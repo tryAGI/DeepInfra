@@ -85,6 +85,12 @@ namespace DeepInfra
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("service_tier_flex_prices")]
+        public global::DeepInfra.ServiceTierTokenPrices? ServiceTierFlexPrices { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("rate_per_explicit_cache_write_token")]
         public global::System.Collections.Generic.Dictionary<string, double>? RatePerExplicitCacheWriteToken { get; set; }
 
@@ -127,6 +133,7 @@ namespace DeepInfra
         /// <param name="ratePerInputTokenCacheWrite"></param>
         /// <param name="ratePerServiceTierPriority"></param>
         /// <param name="ratePerServiceTierFlex"></param>
+        /// <param name="serviceTierFlexPrices"></param>
         /// <param name="ratePerExplicitCacheWriteToken"></param>
         /// <param name="explicitCacheGranularityTokens"></param>
 #if NET7_0_OR_GREATER
@@ -145,6 +152,7 @@ namespace DeepInfra
             double? ratePerInputTokenCacheWrite,
             double? ratePerServiceTierPriority,
             double? ratePerServiceTierFlex,
+            global::DeepInfra.ServiceTierTokenPrices? serviceTierFlexPrices,
             global::System.Collections.Generic.Dictionary<string, double>? ratePerExplicitCacheWriteToken,
             int? explicitCacheGranularityTokens)
         {
@@ -160,6 +168,7 @@ namespace DeepInfra
             this.RatePerInputTokenCacheWrite = ratePerInputTokenCacheWrite;
             this.RatePerServiceTierPriority = ratePerServiceTierPriority;
             this.RatePerServiceTierFlex = ratePerServiceTierFlex;
+            this.ServiceTierFlexPrices = serviceTierFlexPrices;
             this.RatePerExplicitCacheWriteToken = ratePerExplicitCacheWriteToken;
             this.ExplicitCacheGranularityTokens = explicitCacheGranularityTokens;
         }
