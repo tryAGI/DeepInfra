@@ -94,6 +94,18 @@ namespace DeepInfra
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("rejection_reason")]
+        public string? RejectionReason { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("rejection_note")]
+        public string? RejectionNote { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("email")]
         public string? Email { get; set; }
 
@@ -123,6 +135,8 @@ namespace DeepInfra
         /// Default Value: pending
         /// </param>
         /// <param name="inceptionCheck"></param>
+        /// <param name="rejectionReason"></param>
+        /// <param name="rejectionNote"></param>
         /// <param name="email"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -141,6 +155,8 @@ namespace DeepInfra
             int? createdAt,
             string? status,
             global::DeepInfra.InceptionMemberCheck? inceptionCheck,
+            string? rejectionReason,
+            string? rejectionNote,
             string? email)
         {
             this.Company = company ?? throw new global::System.ArgumentNullException(nameof(company));
@@ -156,6 +172,8 @@ namespace DeepInfra
             this.CreatedAt = createdAt;
             this.Status = status;
             this.InceptionCheck = inceptionCheck;
+            this.RejectionReason = rejectionReason;
+            this.RejectionNote = rejectionNote;
             this.Email = email;
         }
 

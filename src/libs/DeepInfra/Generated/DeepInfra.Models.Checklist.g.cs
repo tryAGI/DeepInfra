@@ -15,6 +15,12 @@ namespace DeepInfra
         public bool? Email { get; set; }
 
         /// <summary>
+        /// Where invoices go; may differ from the account email
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("billing_email")]
+        public string? BillingEmail { get; set; }
+
+        /// <summary>
         /// Default Value: false
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("billing_address")]
@@ -149,6 +155,9 @@ namespace DeepInfra
         /// <param name="email">
         /// Default Value: false
         /// </param>
+        /// <param name="billingEmail">
+        /// Where invoices go; may differ from the account email
+        /// </param>
         /// <param name="billingAddress">
         /// Default Value: false
         /// </param>
@@ -194,6 +203,7 @@ namespace DeepInfra
             double stripeBalance,
             double recent,
             bool? email,
+            string? billingEmail,
             bool? billingAddress,
             global::DeepInfra.BillingAddressOut? billingAddressInfo,
             bool? paymentMethod,
@@ -213,6 +223,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.ScopedCredit>? scopedCredits)
         {
             this.Email = email;
+            this.BillingEmail = billingEmail;
             this.BillingAddress = billingAddress;
             this.BillingAddressInfo = billingAddressInfo;
             this.PaymentMethod = paymentMethod;
