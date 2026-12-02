@@ -27,6 +27,12 @@ namespace DeepInfra
         public int? TimeoutSeconds { get; set; }
 
         /// <summary>
+        /// Public container image to boot from instead of the default one, as [registry/]repository[:tag][@sha256:digest]; registries: docker.io, gcr.io, ghcr.io, mcr.microsoft.com, nvcr.io, public.ecr.aws, quay.io. It is pinned at create to the digest of its linux/amd64 manifest, which must be at most 4 GiB compressed, 20 GB unpacked and 127 layers, and must provide /bin/sh (busybox is enough). Commands run as root; its ENTRYPOINT and CMD are not run.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("image")]
+        public string? Image { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -42,17 +48,22 @@ namespace DeepInfra
         /// <param name="timeoutSeconds">
         /// Default Value: 0
         /// </param>
+        /// <param name="image">
+        /// Public container image to boot from instead of the default one, as [registry/]repository[:tag][@sha256:digest]; registries: docker.io, gcr.io, ghcr.io, mcr.microsoft.com, nvcr.io, public.ecr.aws, quay.io. It is pinned at create to the digest of its linux/amd64 manifest, which must be at most 4 GiB compressed, 20 GB unpacked and 127 layers, and must provide /bin/sh (busybox is enough). Commands run as root; its ENTRYPOINT and CMD are not run.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public SandboxCreateIn(
             string? plan,
             global::System.Collections.Generic.Dictionary<string, string>? tags,
-            int? timeoutSeconds)
+            int? timeoutSeconds,
+            string? image)
         {
             this.Plan = plan;
             this.Tags = tags;
             this.TimeoutSeconds = timeoutSeconds;
+            this.Image = image;
         }
 
         /// <summary>
