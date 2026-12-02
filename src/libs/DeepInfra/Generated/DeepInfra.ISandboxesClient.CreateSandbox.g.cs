@@ -51,6 +51,9 @@ namespace DeepInfra
         /// <param name="timeoutSeconds">
         /// Default Value: 0
         /// </param>
+        /// <param name="image">
+        /// Public container image to boot from instead of the default one, as [registry/]repository[:tag][@sha256:digest]; registries: docker.io, gcr.io, ghcr.io, mcr.microsoft.com, nvcr.io, public.ecr.aws, quay.io. It is pinned at create to the digest of its linux/amd64 manifest, which must be at most 4 GiB compressed, 20 GB unpacked and 127 layers, and must provide /bin/sh (busybox is enough). Commands run as root; its ENTRYPOINT and CMD are not run.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -60,6 +63,7 @@ namespace DeepInfra
             string? plan = default,
             global::System.Collections.Generic.Dictionary<string, string>? tags = default,
             int? timeoutSeconds = default,
+            string? image = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

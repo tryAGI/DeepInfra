@@ -36,6 +36,12 @@ internal static partial class SandboxesCreateSandboxCommandApiCommand
     {
         Description = @"",
     };
+
+    private static Option<string?> Image { get; } = new(
+        name: @"--image")
+    {
+        Description = @"Public container image to boot from instead of the default one, as [registry/]repository[:tag][@sha256:digest]; registries: docker.io, gcr.io, ghcr.io, mcr.microsoft.com, nvcr.io, public.ecr.aws, quay.io. It is pinned at create to the digest of its linux/amd64 manifest, which must be at most 4 GiB compressed, 20 GB unpacked and 127 layers, and must provide /bin/sh (busybox is enough). Commands run as root; its ENTRYPOINT and CMD are not run.",
+    };
       private static Option<string?> Input { get; } = new(@"--input")
       {
           Description = "Load request JSON from a file path, '-' for stdin, or an inline JSON object/array string.",
@@ -84,6 +90,7 @@ Create a new sandbox instance with the given plan and settings. The sandbox star
                         command.Options.Add(Plan);
                         command.Options.Add(Tags);
                         command.Options.Add(TimeoutSeconds);
+                        command.Options.Add(Image);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
           command.Options.Add(RequestFile);
@@ -114,6 +121,7 @@ Create a new sandbox instance with the given plan and settings. The sandbox star
                         var plan = CliRuntime.WasSpecified(parseResult, Plan) ? parseResult.GetValue(Plan) : (__requestBase is { } __PlanBaseValue ? __PlanBaseValue.Plan : default);
                         var tags = CliRuntime.WasSpecified(parseResult, Tags) ? parseResult.GetValue(Tags) : (__requestBase is { } __TagsBaseValue ? __TagsBaseValue.Tags : default);
                         var timeoutSeconds = CliRuntime.WasSpecified(parseResult, TimeoutSeconds) ? parseResult.GetValue(TimeoutSeconds) : (__requestBase is { } __TimeoutSecondsBaseValue ? __TimeoutSecondsBaseValue.TimeoutSeconds : default);
+                        var image = CliRuntime.WasSpecified(parseResult, Image) ? parseResult.GetValue(Image) : (__requestBase is { } __ImageBaseValue ? __ImageBaseValue.Image : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
@@ -123,6 +131,7 @@ Create a new sandbox instance with the given plan and settings. The sandbox star
                                     plan: plan,
                                     tags: tags,
                                     timeoutSeconds: timeoutSeconds,
+                                    image: image,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 
