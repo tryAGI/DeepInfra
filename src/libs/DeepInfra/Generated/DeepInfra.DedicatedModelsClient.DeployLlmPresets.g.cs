@@ -53,8 +53,8 @@ namespace DeepInfra
 
         /// <summary>
         /// Deploy Llm Presets<br/>
-        /// DeepInfra presets and mirrored vLLM recipes for ``hf_repo_id``, told apart by<br/>
-        /// ``source``; empty when none. Filter by ``gpu``/``engine``/``source``.
+        /// DeepInfra presets for ``hf_repo_id`` (plus vLLM recipes while custom-weights<br/>
+        /// deploys are on); empty when none. Filter by ``gpu``/``engine``/``source``.
         /// </summary>
         /// <param name="hfRepoId"></param>
         /// <param name="gpu"></param>
@@ -90,8 +90,8 @@ namespace DeepInfra
         }
         /// <summary>
         /// Deploy Llm Presets<br/>
-        /// DeepInfra presets and mirrored vLLM recipes for ``hf_repo_id``, told apart by<br/>
-        /// ``source``; empty when none. Filter by ``gpu``/``engine``/``source``.
+        /// DeepInfra presets for ``hf_repo_id`` (plus vLLM recipes while custom-weights<br/>
+        /// deploys are on); empty when none. Filter by ``gpu``/``engine``/``source``.
         /// </summary>
         /// <param name="hfRepoId"></param>
         /// <param name="gpu"></param>

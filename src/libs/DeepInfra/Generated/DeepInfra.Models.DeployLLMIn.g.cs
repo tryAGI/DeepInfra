@@ -31,7 +31,7 @@ namespace DeepInfra
         public int? NumGpus { get; set; }
 
         /// <summary>
-        ///
+        /// Custom weights; temporarily not accepted (422). Use base_model.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("hf")]
         public global::DeepInfra.HFWeights? Hf { get; set; }
@@ -67,7 +67,7 @@ namespace DeepInfra
         public global::DeepInfra.StandardArgs? StandardArgs { get; set; }
 
         /// <summary>
-        /// Apply a stored preset or vLLM recipe by id. A non-empty standard_args in this request replaces the preset's whole standard_args.
+        /// Apply a stored preset by id. A non-empty standard_args in this request replaces the preset's whole standard_args.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("preset_id")]
         public string? PresetId { get; set; }
@@ -91,7 +91,9 @@ namespace DeepInfra
         /// Number of GPUs used by one instance<br/>
         /// Default Value: 1
         /// </param>
-        /// <param name="hf"></param>
+        /// <param name="hf">
+        /// Custom weights; temporarily not accepted (422). Use base_model.
+        /// </param>
         /// <param name="baseModel">
         /// Base public model
         /// </param>
@@ -106,7 +108,7 @@ namespace DeepInfra
         /// Engine tuning knobs. Values are validated on submission; unsupported or out-of-range values are rejected. Unset knobs use the model/engine defaults.
         /// </param>
         /// <param name="presetId">
-        /// Apply a stored preset or vLLM recipe by id. A non-empty standard_args in this request replaces the preset's whole standard_args.
+        /// Apply a stored preset by id. A non-empty standard_args in this request replaces the preset's whole standard_args.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

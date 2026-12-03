@@ -60,6 +60,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -77,6 +80,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities = default,
             string? serviceTier = default,
             string? instruction = default,
+            bool? diarize = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
 
@@ -102,6 +106,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::DeepInfra.ApiException"></exception>
@@ -119,6 +126,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities = default,
             string? serviceTier = default,
             string? instruction = default,
+            bool? diarize = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
@@ -143,6 +151,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::DeepInfra.ApiException"></exception>
@@ -160,6 +171,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities = default,
             string? serviceTier = default,
             string? instruction = default,
+            bool? diarize = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

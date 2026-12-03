@@ -72,6 +72,12 @@ namespace DeepInfra
         public string? Instruction { get; set; }
 
         /// <summary>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("diarize")]
+        public bool? Diarize { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -94,6 +100,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -107,7 +116,8 @@ namespace DeepInfra
             double? temperature,
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities,
             string? serviceTier,
-            string? instruction)
+            string? instruction,
+            bool? diarize)
         {
             this.File = file ?? throw new global::System.ArgumentNullException(nameof(file));
             this.Filename = filename ?? throw new global::System.ArgumentNullException(nameof(filename));
@@ -119,6 +129,7 @@ namespace DeepInfra
             this.TimestampGranularities = timestampGranularities;
             this.ServiceTier = serviceTier;
             this.Instruction = instruction;
+            this.Diarize = diarize;
         }
 
         /// <summary>

@@ -277,6 +277,14 @@ namespace DeepInfra
                                     name: "\"instruction\"");
 
                             }
+                            if (request.Diarize != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((global::System.Convert.ToString(request.Diarize, global::System.Globalization.CultureInfo.InvariantCulture) ?? string.Empty).ToLowerInvariant()),
+                                    name: "\"diarize\"");
+
+                            }
 
                             __httpRequest.Content = __httpRequestContent;
 
@@ -622,6 +630,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -639,6 +650,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities = default,
             string? serviceTier = default,
             string? instruction = default,
+            bool? diarize = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -654,6 +666,7 @@ namespace DeepInfra
                 TimestampGranularities = timestampGranularities,
                 ServiceTier = serviceTier,
                 Instruction = instruction,
+                Diarize = diarize,
             };
 
             return await OpenaiAudioTranscriptionsAsync(
@@ -687,6 +700,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::DeepInfra.ApiException"></exception>
@@ -704,6 +720,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities = default,
             string? serviceTier = default,
             string? instruction = default,
+            bool? diarize = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -721,6 +738,7 @@ namespace DeepInfra
                 TimestampGranularities = timestampGranularities,
                 ServiceTier = serviceTier,
                 Instruction = instruction,
+                Diarize = diarize,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -898,6 +916,14 @@ namespace DeepInfra
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent(request.Instruction ?? string.Empty),
                                     name: "\"instruction\"");
+
+                            }
+                            if (request.Diarize != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((global::System.Convert.ToString(request.Diarize, global::System.Globalization.CultureInfo.InvariantCulture) ?? string.Empty).ToLowerInvariant()),
+                                    name: "\"diarize\"");
 
                             }
 
@@ -1239,6 +1265,9 @@ namespace DeepInfra
         /// <param name="timestampGranularities"></param>
         /// <param name="serviceTier"></param>
         /// <param name="instruction"></param>
+        /// <param name="diarize">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::DeepInfra.ApiException"></exception>
@@ -1256,6 +1285,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>? timestampGranularities = default,
             string? serviceTier = default,
             string? instruction = default,
+            bool? diarize = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -1273,6 +1303,7 @@ namespace DeepInfra
                 TimestampGranularities = timestampGranularities,
                 ServiceTier = serviceTier,
                 Instruction = instruction,
+                Diarize = diarize,
             };
             PrepareArguments(
                 client: HttpClient);
@@ -1450,6 +1481,14 @@ namespace DeepInfra
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent(request.Instruction ?? string.Empty),
                                     name: "\"instruction\"");
+
+                            }
+                            if (request.Diarize != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent((global::System.Convert.ToString(request.Diarize, global::System.Globalization.CultureInfo.InvariantCulture) ?? string.Empty).ToLowerInvariant()),
+                                    name: "\"diarize\"");
 
                             }
 
