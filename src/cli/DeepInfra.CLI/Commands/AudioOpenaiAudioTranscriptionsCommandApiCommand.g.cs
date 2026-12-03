@@ -87,6 +87,10 @@ internal static partial class AudioOpenaiAudioTranscriptionsCommandApiCommand
     {
         Description = @"",
     };
+
+    private static Option<bool?> Diarize { get; } = CliRuntime.CreateNullableBoolOption(
+        name: @"--diarize",
+        description: @"");
       private static Option<string?> Input { get; } = new(@"--input")
       {
           Description = "Load request JSON from a file path, '-' for stdin, or an inline JSON object/array string.",
@@ -142,6 +146,7 @@ internal static partial class AudioOpenaiAudioTranscriptionsCommandApiCommand
                         command.Options.Add(TimestampGranularities);
                         command.Options.Add(ServiceTier);
                         command.Options.Add(Instruction);
+                        command.Options.Add(Diarize);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
           command.Options.Add(RequestFile);
@@ -180,6 +185,7 @@ internal static partial class AudioOpenaiAudioTranscriptionsCommandApiCommand
                         var timestampGranularities = CliRuntime.WasSpecified(parseResult, TimestampGranularities) ? parseResult.GetValue(TimestampGranularities) : (__requestBase is { } __TimestampGranularitiesBaseValue ? __TimestampGranularitiesBaseValue.TimestampGranularities : default);
                         var serviceTier = CliRuntime.WasSpecified(parseResult, ServiceTier) ? parseResult.GetValue(ServiceTier) : (__requestBase is { } __ServiceTierBaseValue ? __ServiceTierBaseValue.ServiceTier : default);
                         var instruction = CliRuntime.WasSpecified(parseResult, Instruction) ? parseResult.GetValue(Instruction) : (__requestBase is { } __InstructionBaseValue ? __InstructionBaseValue.Instruction : default);
+                        var diarize = CliRuntime.WasSpecified(parseResult, Diarize) ? parseResult.GetValue(Diarize) : (__requestBase is { } __DiarizeBaseValue ? __DiarizeBaseValue.Diarize : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
@@ -197,6 +203,7 @@ internal static partial class AudioOpenaiAudioTranscriptionsCommandApiCommand
                                     timestampGranularities: timestampGranularities,
                                     serviceTier: serviceTier,
                                     instruction: instruction,
+                                    diarize: diarize,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 

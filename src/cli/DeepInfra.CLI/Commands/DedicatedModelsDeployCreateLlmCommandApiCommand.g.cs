@@ -42,7 +42,7 @@ internal static partial class DedicatedModelsDeployCreateLlmCommandApiCommand
     private static Option<global::DeepInfra.HFWeights?> Hf { get; } = new(
         name: @"--hf")
     {
-        Description = @"",
+        Description = @"Custom weights; temporarily not accepted (422). Use base_model.",
     };
 
     private static Option<string?> BaseModel { get; } = new(
@@ -66,7 +66,7 @@ internal static partial class DedicatedModelsDeployCreateLlmCommandApiCommand
     private static Option<string?> PresetId { get; } = new(
         name: @"--preset-id")
     {
-        Description = @"Apply a stored preset or vLLM recipe by id. A non-empty standard_args in this request replaces the preset's whole standard_args.",
+        Description = @"Apply a stored preset by id. A non-empty standard_args in this request replaces the preset's whole standard_args.",
     };
     private static readonly ScaleSettingsOptionSet SettingsOptions = ScaleSettingsOptionSet.Create(@"settings");
 

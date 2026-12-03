@@ -69,8 +69,8 @@ internal static partial class DedicatedModelsDeployLlmPresetsCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"deploy-llm-presets", @"Deploy Llm Presets
-DeepInfra presets and mirrored vLLM recipes for ``hf_repo_id``, told apart by
-``source``; empty when none. Filter by ``gpu``/``engine``/``source``.");
+DeepInfra presets for ``hf_repo_id`` (plus vLLM recipes while custom-weights
+deploys are on); empty when none. Filter by ``gpu``/``engine``/``source``.");
                         command.Options.Add(HfRepoId);
                         command.Options.Add(Gpu);
                         command.Options.Add(Engine);
