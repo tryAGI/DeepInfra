@@ -641,6 +641,9 @@ namespace DeepInfra
         /// <param name="presetId">
         /// Apply a stored preset by id. A non-empty standard_args in this request replaces the preset's whole standard_args.
         /// </param>
+        /// <param name="templateName">
+        /// Admins only: build the deployment from this template version (di-tpl/&lt;lineage&gt;-v&lt;N&gt;) of base_model, promoted or not.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -657,6 +660,7 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<string>? extraArgs = default,
             global::DeepInfra.StandardArgs? standardArgs = default,
             string? presetId = default,
+            string? templateName = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -672,6 +676,7 @@ namespace DeepInfra
                 ExtraArgs = extraArgs,
                 StandardArgs = standardArgs,
                 PresetId = presetId,
+                TemplateName = templateName,
             };
 
             return await DeployCreateLlmAsync(

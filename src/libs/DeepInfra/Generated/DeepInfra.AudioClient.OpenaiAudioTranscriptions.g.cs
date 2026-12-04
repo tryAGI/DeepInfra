@@ -258,7 +258,7 @@ namespace DeepInfra
 
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent(request.TimestampGranularities.ToString() ?? string.Empty),
-                                    name: "\"timestamp_granularities\"");
+                                    name: "\"timestamp_granularities[]\"");
 
                             }
                             if (request.ServiceTier != default)
@@ -899,7 +899,7 @@ namespace DeepInfra
 
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent(request.TimestampGranularities.ToString() ?? string.Empty),
-                                    name: "\"timestamp_granularities\"");
+                                    name: "\"timestamp_granularities[]\"");
 
                             }
                             if (request.ServiceTier != default)
@@ -1464,7 +1464,7 @@ namespace DeepInfra
 
                                 __httpRequestContent.Add(
                                     content: new global::System.Net.Http.StringContent(request.TimestampGranularities.ToString() ?? string.Empty),
-                                    name: "\"timestamp_granularities\"");
+                                    name: "\"timestamp_granularities[]\"");
 
                             }
                             if (request.ServiceTier != default)

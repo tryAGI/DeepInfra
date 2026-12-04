@@ -73,6 +73,12 @@ namespace DeepInfra
         public string? PresetId { get; set; }
 
         /// <summary>
+        /// Admins only: build the deployment from this template version (di-tpl/&lt;lineage&gt;-v&lt;N&gt;) of base_model, promoted or not.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("template_name")]
+        public string? TemplateName { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -110,6 +116,9 @@ namespace DeepInfra
         /// <param name="presetId">
         /// Apply a stored preset by id. A non-empty standard_args in this request replaces the preset's whole standard_args.
         /// </param>
+        /// <param name="templateName">
+        /// Admins only: build the deployment from this template version (di-tpl/&lt;lineage&gt;-v&lt;N&gt;) of base_model, promoted or not.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -123,7 +132,8 @@ namespace DeepInfra
             global::DeepInfra.ScaleSettings? settings,
             global::System.Collections.Generic.IList<string>? extraArgs,
             global::DeepInfra.StandardArgs? standardArgs,
-            string? presetId)
+            string? presetId,
+            string? templateName)
         {
             this.ModelName = modelName ?? throw new global::System.ArgumentNullException(nameof(modelName));
             this.Gpu = gpu;
@@ -135,6 +145,7 @@ namespace DeepInfra
             this.ExtraArgs = extraArgs;
             this.StandardArgs = standardArgs;
             this.PresetId = presetId;
+            this.TemplateName = templateName;
         }
 
         /// <summary>
