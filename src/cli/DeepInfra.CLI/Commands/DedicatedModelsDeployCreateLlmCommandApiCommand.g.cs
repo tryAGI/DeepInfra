@@ -68,6 +68,12 @@ internal static partial class DedicatedModelsDeployCreateLlmCommandApiCommand
     {
         Description = @"Apply a stored preset by id. A non-empty standard_args in this request replaces the preset's whole standard_args.",
     };
+
+    private static Option<string?> TemplateName { get; } = new(
+        name: @"--template-name")
+    {
+        Description = @"Admins only: build the deployment from this template version (di-tpl/<lineage>-v<N>) of base_model, promoted or not.",
+    };
     private static readonly ScaleSettingsOptionSet SettingsOptions = ScaleSettingsOptionSet.Create(@"settings");
 
     private static readonly StandardArgsOptionSet StandardArgsOptions = StandardArgsOptionSet.Create(@"standard-args");
@@ -122,7 +128,8 @@ internal static partial class DedicatedModelsDeployCreateLlmCommandApiCommand
                         command.Options.Add(BaseModel);
                         command.Options.Add(ContainerImage);
                         command.Options.Add(ExtraArgs);
-                        command.Options.Add(PresetId);                        command.Options.Add(SettingsOptions.MinInstances);
+                        command.Options.Add(PresetId);
+                        command.Options.Add(TemplateName);                        command.Options.Add(SettingsOptions.MinInstances);
                         command.Options.Add(SettingsOptions.MaxInstances);                        command.Options.Add(StandardArgsOptions.MaxContextSize);
                         command.Options.Add(StandardArgsOptions.MaxConcurrentRequests);
                         command.Options.Add(StandardArgsOptions.MaxImagesPerPrompt);
@@ -164,6 +171,7 @@ internal static partial class DedicatedModelsDeployCreateLlmCommandApiCommand
                         var containerImage = CliRuntime.WasSpecified(parseResult, ContainerImage) ? parseResult.GetValue(ContainerImage) : (__requestBase is { } __ContainerImageBaseValue ? __ContainerImageBaseValue.ContainerImage : default);
                         var extraArgs = CliRuntime.WasSpecified(parseResult, ExtraArgs) ? parseResult.GetValue(ExtraArgs) : (__requestBase is { } __ExtraArgsBaseValue ? __ExtraArgsBaseValue.ExtraArgs : default);
                         var presetId = CliRuntime.WasSpecified(parseResult, PresetId) ? parseResult.GetValue(PresetId) : (__requestBase is { } __PresetIdBaseValue ? __PresetIdBaseValue.PresetId : default);
+                        var templateName = CliRuntime.WasSpecified(parseResult, TemplateName) ? parseResult.GetValue(TemplateName) : (__requestBase is { } __TemplateNameBaseValue ? __TemplateNameBaseValue.TemplateName : default);
 
                         var __SettingsBase = __requestBase is { } __SettingsBaseValue ? __SettingsBaseValue.Settings : default;                        var settingsMinInstances = CliRuntime.WasSpecified(parseResult, SettingsOptions.MinInstances) ? parseResult.GetValue(SettingsOptions.MinInstances) : (__SettingsBase is { } __SettingsminInstancesBaseValue ? __SettingsminInstancesBaseValue.MinInstances : default);
                         var settingsMaxInstances = CliRuntime.WasSpecified(parseResult, SettingsOptions.MaxInstances) ? parseResult.GetValue(SettingsOptions.MaxInstances) : (__SettingsBase is { } __SettingsmaxInstancesBaseValue ? __SettingsmaxInstancesBaseValue.MaxInstances : default);
@@ -212,6 +220,7 @@ internal static partial class DedicatedModelsDeployCreateLlmCommandApiCommand
                                     containerImage: containerImage,
                                     extraArgs: extraArgs,
                                     presetId: presetId,
+                                    templateName: templateName,
                                     settings: settings,
                                     standardArgs: standardArgs,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
