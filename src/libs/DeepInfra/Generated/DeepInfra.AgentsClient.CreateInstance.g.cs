@@ -724,7 +724,7 @@ namespace DeepInfra
         /// <param name="xiApiKey"></param>
         /// <param name="xApiKey"></param>
         /// <param name="name">
-        /// Instance name
+        /// Instance name. Name can contain letters, digits, spaces, dots, underscores and hyphens, and must start with a letter or digit.
         /// </param>
         /// <param name="agentTypeId">
         /// Agent type identifier<br/>

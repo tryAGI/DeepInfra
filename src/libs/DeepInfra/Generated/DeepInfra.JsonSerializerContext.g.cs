@@ -6,313 +6,25 @@ namespace DeepInfra
     /// <summary>
     ///
     /// </summary>
-    #pragma warning disable CS3016 // Converter type array in this attribute is not CLS-compliant.
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
-        Converters = new global::System.Type[]
-        {
-            typeof(global::DeepInfra.JsonConverters.InceptionMemberCheckStatusJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InceptionMemberCheckStatusNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SuspendReasonJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SuspendReasonNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AgentInstanceStateJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AgentInstanceStateNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AnthropicOutputConfigEffortJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AnthropicOutputConfigEffortNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AnthropicThinkingConfigTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AnthropicThinkingConfigTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormatJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormatNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1ItemJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1ItemNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormatJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormatNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ChatReasoningSettingsEffortJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ChatReasoningSettingsEffortNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ContainerRentalStateOutJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ContainerRentalStateOutNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeployGPUsJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeployGPUsNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeployTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeployTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeploymentOutStandardArgsKvCacheDtypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeploymentOutStandardArgsKvCacheDtypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeploymentOutStandardArgsQuantizationJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.DeploymentOutStandardArgsQuantizationNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.HFTasksEJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.HFTasksENullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.HardwareOptionTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.HardwareOptionTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ImageURLDetailJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ImageURLDetailNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputAudioFormatJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputAudioFormatNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputImagePartDetailJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputImagePartDetailNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputMessageItemRoleJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputMessageItemRoleNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ModelDocBlockKeyJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ModelDocBlockKeyNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ModelProviderJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ModelProviderNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIBatchesInEndpointJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIBatchesInEndpointNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIChatCompletionsInToolChoiceJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIChatCompletionsInToolChoiceNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIChatCompletionsInReasoningEffortJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIChatCompletionsInReasoningEffortNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInTaskJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInTaskNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInEncodingFormatJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIEmbeddingsInEncodingFormatNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIFilePurposeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIFilePurposeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIImagesResponseFormatJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenAIImagesResponseFormatNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsKvCacheDtypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsKvCacheDtypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsQuantizationJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsQuantizationNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PricingTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PricingTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PromptCacheOptionsModeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PromptCacheOptionsModeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PromptCacheOptionsTtlJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.PromptCacheOptionsTtlNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.RateLimitRequestStateJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.RateLimitRequestStateNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ReasoningSummaryPartTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ReasoningSummaryPartTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.RebalanceStatusDirectionJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.RebalanceStatusDirectionNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ResponsesInToolChoiceEnumJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ResponsesInToolChoiceEnumNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ResponsesInTruncationJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ResponsesInTruncationNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ResponsesReasoningConfigEffortJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ResponsesReasoningConfigEffortNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SchemaVariantKeyJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SchemaVariantKeyNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ScopeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ScopeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ServiceTierJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ServiceTierNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SourceTypeEnumJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SourceTypeEnumNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.StandardArgsKvCacheDtypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.StandardArgsKvCacheDtypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.StandardArgsQuantizationJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.StandardArgsQuantizationNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.TtsResponseFormatJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.TtsResponseFormatNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorTypeJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorTypeNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ContainerRentalsListV1ContainersGetStateJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.ContainerRentalsListV1ContainersGetStateNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenclawListV1AgentsGetStateJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.OpenclawListV1AgentsGetStateNullableJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.InputVariant2ItemVariant2ItemJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.QuestionsJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, int?>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnthropicSystemContent>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnthropicSystemContent>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.HardwarePricingServerless, global::DeepInfra.HardwarePricingDedicated>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>),
-
-            typeof(global::DeepInfra.JsonConverters.OneOfJsonConverter<global::DeepInfra.ChatCompletionToolMessage, global::DeepInfra.ChatCompletionAssistantMessage, global::DeepInfra.ChatCompletionUserMessage, global::DeepInfra.ChatCompletionSystemMessage>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<int>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>),
-
-            typeof(global::DeepInfra.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>>),
-
-            typeof(global::DeepInfra.JsonConverters.OneOfJsonConverter<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesInToolChoiceEnum?, global::DeepInfra.ResponsesFunctionToolChoice, object>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesFunctionTool, object>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesTextFormatText, global::DeepInfra.ResponsesTextFormatJsonObject, global::DeepInfra.ResponsesTextFormatJsonSchema>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.NoulAnswer, global::DeepInfra.ChoiceAnswer, global::DeepInfra.ScoreAnswer>),
-
-            typeof(global::DeepInfra.JsonConverters.AllOfJsonConverter<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2>),
-
-            typeof(global::DeepInfra.JsonConverters.AllOfJsonConverter<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
-
-            typeof(global::DeepInfra.JsonConverters.UnixTimestampJsonConverter),
-        })]
-    #pragma warning restore CS3016
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.JsonSerializerContextTypes))]
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_9ab12734c2c29855")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_a40b1aecbc883af8")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>), TypeInfoPropertyName = "ChatCompletionContentPartFile_7943306c01bed143")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>), TypeInfoPropertyName = "ModelPricingFrameUnits_74364e10aab2ab1b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>), TypeInfoPropertyName = "ModelPricingFrameUnits_b60964b5ebc3097b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>?), TypeInfoPropertyName = "ChatCompletionContentPartFile_3aec80bea8bc0e9c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>?), TypeInfoPropertyName = "ChatCompletionContentPartFile_766bf46123ea8573")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>?), TypeInfoPropertyName = "ModelPricingFrameUnits_6ea86b27c5e04f0a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>?), TypeInfoPropertyName = "ModelPricingFrameUnits_ed89053ab1900c9d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.List<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_df47dc9f665694eb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_58ddb530ade85ec8")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AddCardOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AddFundsIn))]
@@ -394,9 +106,13 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTimeOffset))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.Scope>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Scope), TypeInfoPropertyName = "Scope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.ApiTokenStatusEventOut>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenScopeOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenScopesIn))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutAction), TypeInfoPropertyName = "ApiTokenStatusEventOutAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutBy), TypeInfoPropertyName = "ApiTokenStatusEventOutBy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenVercelExportBodyIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AudioURL))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.BatchErrorData))]
@@ -443,9 +159,6 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChatCompletionSystemMessage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChatCompletionToolMessage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChatCompletionUserMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_9ab12734c2c29855")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_a40b1aecbc883af8")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>), TypeInfoPropertyName = "ChatCompletionContentPartFile_7943306c01bed143")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChatReasoningSettings))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChatReasoningSettingsEffort), TypeInfoPropertyName = "ChatReasoningSettingsEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChoiceAnswer))]
@@ -566,7 +279,6 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelFieldInfo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelInfoOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.ModelFieldInfo>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>), TypeInfoPropertyName = "ModelPricingFrameUnits_74364e10aab2ab1b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelPricingTime))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelPricingUptime))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelPricingTokens))]
@@ -582,13 +294,11 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelMetaIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelNameSuggestionOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelOut))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>), TypeInfoPropertyName = "ModelPricingFrameUnits_b60964b5ebc3097b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ServiceTierTokenPrices))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelPublicityIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.NoulAnswer))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIBatchesIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIBatchesInEndpoint), TypeInfoPropertyName = "OpenAIBatchesInEndpoint2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIBatchesOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIChatCompletionsIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.ChatCompletionToolMessage, global::DeepInfra.ChatCompletionAssistantMessage, global::DeepInfra.ChatCompletionUserMessage, global::DeepInfra.ChatCompletionSystemMessage>>))]
@@ -732,10 +442,113 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.SandboxOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.SandboxPlanOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.KeyLimitOut>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SuspendReason?), TypeInfoPropertyName = "NullableSuspendReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.InceptionMemberCheckStatus?), TypeInfoPropertyName = "NullableInceptionMemberCheckStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(long?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AgentInstanceState?), TypeInfoPropertyName = "NullableAgentInstanceState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ServiceTier?), TypeInfoPropertyName = "NullableServiceTier2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnthropicSystemContent>>?), TypeInfoPropertyName = "NullableAnyOfStringIListAnthropicSystemContent2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnthropicOutputConfigEffort?), TypeInfoPropertyName = "NullableAnthropicOutputConfigEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnthropicThinkingConfigType?), TypeInfoPropertyName = "NullableAnthropicThinkingConfigType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTimeOffset?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Scope?), TypeInfoPropertyName = "NullableScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutAction?), TypeInfoPropertyName = "NullableApiTokenStatusEventOutAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutBy?), TypeInfoPropertyName = "NullableApiTokenStatusEventOutBy2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormat?), TypeInfoPropertyName = "NullableBodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item?), TypeInfoPropertyName = "NullableBodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat?), TypeInfoPropertyName = "NullableBodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIImagesResponseFormat?), TypeInfoPropertyName = "NullableOpenAIImagesResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>?), TypeInfoPropertyName = "NullableAnyOfStringIListChatCompletionContentPartText2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChatReasoningSettingsEffort?), TypeInfoPropertyName = "NullableChatReasoningSettingsEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ContainerRentalStateOut?), TypeInfoPropertyName = "NullableContainerRentalStateOut2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.RateLimitRequestState?), TypeInfoPropertyName = "NullableRateLimitRequestState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeployGPUs?), TypeInfoPropertyName = "NullableDeployGPUs2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelProvider?), TypeInfoPropertyName = "NullableModelProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeployType?), TypeInfoPropertyName = "NullableDeployType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype?), TypeInfoPropertyName = "NullableDeploymentOutStandardArgsKvCacheDtype2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeploymentOutStandardArgsQuantization?), TypeInfoPropertyName = "NullableDeploymentOutStandardArgsQuantization2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.TtsResponseFormat?), TypeInfoPropertyName = "NullableTtsResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.HFTasksE?), TypeInfoPropertyName = "NullableHFTasksE2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.HardwareOptionType?), TypeInfoPropertyName = "NullableHardwareOptionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.HardwarePricingServerless, global::DeepInfra.HardwarePricingDedicated>?), TypeInfoPropertyName = "NullableAnyOfHardwarePricingServerlessHardwarePricingDedicated2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ImageURLDetail?), TypeInfoPropertyName = "NullableImageURLDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.InputAudioFormat?), TypeInfoPropertyName = "NullableInputAudioFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>>?), TypeInfoPropertyName = "NullableAnyOfStringIListAnyOfInputTextPartInputImagePartInputFilePart2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>?), TypeInfoPropertyName = "NullableAnyOfInputTextPartInputImagePartInputFilePart2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.InputImagePartDetail?), TypeInfoPropertyName = "NullableInputImagePartDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.InputMessageItemRole?), TypeInfoPropertyName = "NullableInputMessageItemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>>?), TypeInfoPropertyName = "NullableAnyOfStringIListAnyOfInputTextPartInputImagePartInputFilePartOutputTextPart2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>?), TypeInfoPropertyName = "NullableAnyOfInputTextPartInputImagePartInputFilePartOutputTextPart2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ModelDocBlockKey?), TypeInfoPropertyName = "NullableModelDocBlockKey2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIBatchesInEndpoint?), TypeInfoPropertyName = "NullableOpenAIBatchesInEndpoint2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OneOf<global::DeepInfra.ChatCompletionToolMessage, global::DeepInfra.ChatCompletionAssistantMessage, global::DeepInfra.ChatCompletionUserMessage, global::DeepInfra.ChatCompletionSystemMessage>?), TypeInfoPropertyName = "ChatCompletionSystemMessage_ab9fbe9def0da897")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<string>>?), TypeInfoPropertyName = "NullableAnyOfStringIListString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>?), TypeInfoPropertyName = "NullableAnyOfOpenAIChatCompletionsInToolChoiceFunctionTool2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIChatCompletionsInToolChoice?), TypeInfoPropertyName = "NullableOpenAIChatCompletionsInToolChoice2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>?), TypeInfoPropertyName = "NullableAnyOfTextResponseFormatJsonObjectResponseFormatJsonSchemaResponseFormatRegexResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIChatCompletionsInReasoningEffort?), TypeInfoPropertyName = "NullableOpenAIChatCompletionsInReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<int>>?), TypeInfoPropertyName = "NullableAnyOfStringIListInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>>?), TypeInfoPropertyName = "NullableAnyOfStringIListAnyOfStringIListInputVariant2ItemVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListInputVariant2ItemVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.InputVariant2ItemVariant2Item?), TypeInfoPropertyName = "NullableInputVariant2ItemVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType?), TypeInfoPropertyName = "NullableOpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIEmbeddingsInInputType?), TypeInfoPropertyName = "NullableOpenAIEmbeddingsInInputType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIEmbeddingsInTask?), TypeInfoPropertyName = "NullableOpenAIEmbeddingsInTask2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIEmbeddingsInEncodingFormat?), TypeInfoPropertyName = "NullableOpenAIEmbeddingsInEncodingFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenAIFilePurpose?), TypeInfoPropertyName = "NullableOpenAIFilePurpose2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype?), TypeInfoPropertyName = "NullablePresetConfigOutStandardArgsKvCacheDtype2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.PresetConfigOutStandardArgsQuantization?), TypeInfoPropertyName = "NullablePresetConfigOutStandardArgsQuantization2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.PricingType?), TypeInfoPropertyName = "NullablePricingType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.PromptCacheOptionsMode?), TypeInfoPropertyName = "NullablePromptCacheOptionsMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.PromptCacheOptionsTtl?), TypeInfoPropertyName = "NullablePromptCacheOptionsTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ReasoningSummaryPartType?), TypeInfoPropertyName = "NullableReasoningSummaryPartType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.RebalanceStatusDirection?), TypeInfoPropertyName = "NullableRebalanceStatusDirection2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OneOf<string, global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>>?), TypeInfoPropertyName = "NullableOneOfStringIListOneOfInputMessageItemInputFunctionCallItemInputFunctionCallOutputItemInputReasoningItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>?), TypeInfoPropertyName = "NullableOneOfInputMessageItemInputFunctionCallItemInputFunctionCallOutputItemInputReasoningItem2")]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_9ab12734c2c29855")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_a40b1aecbc883af8")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>), TypeInfoPropertyName = "ChatCompletionContentPartFile_7943306c01bed143")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>), TypeInfoPropertyName = "ModelPricingFrameUnits_74364e10aab2ab1b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>), TypeInfoPropertyName = "ModelPricingFrameUnits_b60964b5ebc3097b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>?), TypeInfoPropertyName = "ChatCompletionContentPartFile_3aec80bea8bc0e9c")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>?), TypeInfoPropertyName = "ChatCompletionContentPartFile_766bf46123ea8573")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>?), TypeInfoPropertyName = "ModelPricingFrameUnits_6ea86b27c5e04f0a")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>?), TypeInfoPropertyName = "ModelPricingFrameUnits_ed89053ab1900c9d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.List<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_df47dc9f665694eb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_58ddb530ade85ec8")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>?), TypeInfoPropertyName = "NullableAnyOfResponsesFunctionToolResponsesWebSearchToolResponsesNamespaceToolObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ResponsesInToolChoiceEnum?, global::DeepInfra.ResponsesFunctionToolChoice, object>?), TypeInfoPropertyName = "NullableAnyOfResponsesInToolChoiceEnumResponsesFunctionToolChoiceObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ResponsesInToolChoiceEnum?), TypeInfoPropertyName = "NullableResponsesInToolChoiceEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ResponsesInTruncation?), TypeInfoPropertyName = "NullableResponsesInTruncation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, object>?), TypeInfoPropertyName = "NullableAnyOfResponsesFunctionToolObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ResponsesReasoningConfigEffort?), TypeInfoPropertyName = "NullableResponsesReasoningConfigEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.ResponsesTextFormatText, global::DeepInfra.ResponsesTextFormatJsonObject, global::DeepInfra.ResponsesTextFormatJsonSchema>?), TypeInfoPropertyName = "NullableAnyOfResponsesTextFormatTextResponsesTextFormatJsonObjectResponsesTextFormatJsonSchema2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SchemaVariantKey?), TypeInfoPropertyName = "NullableSchemaVariantKey2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SourceTypeEnum?), TypeInfoPropertyName = "NullableSourceTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.StandardArgsKvCacheDtype?), TypeInfoPropertyName = "NullableStandardArgsKvCacheDtype2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.StandardArgsQuantization?), TypeInfoPropertyName = "NullableStandardArgsQuantization2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<global::DeepInfra.NoulAnswer, global::DeepInfra.ChoiceAnswer, global::DeepInfra.ScoreAnswer>?), TypeInfoPropertyName = "NullableAnyOfNoulAnswerChoiceAnswerScoreAnswer2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AllOf<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2>?), TypeInfoPropertyName = "NullableAllOfVideoGenerationInCreateVideoGenerationV1VideosPostRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AllOf<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2>?), TypeInfoPropertyName = "NullableAllOfVideoGenerationInCreateVideoGenerationV1OpenaiVideosPostRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, object, global::System.Collections.Generic.IList<object>>?), TypeInfoPropertyName = "NullableAnyOfStringObjectIListObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Questions?), TypeInfoPropertyName = "NullableQuestions2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType?), TypeInfoPropertyName = "NullableSystemoneV1DecisionsPostRequestQuestionsDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ContainerRentalsListV1ContainersGetState?), TypeInfoPropertyName = "NullableContainerRentalsListV1ContainersGetState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.OpenclawListV1AgentsGetState?), TypeInfoPropertyName = "NullableOpenclawListV1AgentsGetState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ScopedCredit>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ValidationError>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.InvoiceListItem>))]
@@ -750,14 +563,13 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnthropicTool>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnthropicModelOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.Scope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ApiTokenStatusEventOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.BatchErrorData>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<byte[]>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.List<global::DeepInfra.ChatCompletionContentPartText>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ChatCompletionContentPartText>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ChatCompletionMessageToolCall>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, global::System.Collections.Generic.List<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_df47dc9f665694eb")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>), TypeInfoPropertyName = "ChatCompletionContentPartFile_58ddb530ade85ec8")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.CustomerRateLimitRequestOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.GPUAvailabilityInfo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.List<global::System.Collections.Generic.List<string>>>))]
@@ -810,7 +622,918 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.SandboxOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.SandboxPlanOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.KeyLimitOut>))]
+    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+    /// <summary>
+    ///
+    /// </summary>
     public sealed partial class SourceGenerationContext : global::System.Text.Json.Serialization.JsonSerializerContext
     {
+        private static readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver Resolver = new LazyChunkResolver();
+
+        [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
+        internal static global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver TypeInfoResolver => Resolver;
+
+
+        private static readonly global::System.Text.Json.JsonSerializerOptions DefaultOptions = CreateDefaultOptions();
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static SourceGenerationContext Default { get; } = new(DefaultOptions);
+
+        private SourceGenerationContext(global::System.Text.Json.JsonSerializerOptions options)
+            : base(options)
+        {
+        }
+
+        /// <inheritdoc />
+        protected override global::System.Text.Json.JsonSerializerOptions? GeneratedSerializerOptions => DefaultOptions;
+
+        /// <inheritdoc />
+        public override global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(global::System.Type type)
+        {
+            return Resolver.GetTypeInfo(type, Options);
+        }
+
+                internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
+        {
+            options.Converters.Add(new global::DeepInfra.JsonConverters.InputVariant2ItemVariant2ItemJsonConverter());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.QuestionsJsonConverter());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnthropicSystemContent>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnthropicSystemContent>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.ChatCompletionContentPartText>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ChatCompletionContentPartText, global::DeepInfra.ChatCompletionContentPartImage, global::DeepInfra.ChatCompletionContentPartAudio, global::DeepInfra.ChatCompletionContentPartAudioURL, global::DeepInfra.ChatCompletionContentPartVideo, global::DeepInfra.ChatCompletionContentPartFile>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.HardwarePricingServerless, global::DeepInfra.HardwarePricingDedicated>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.OneOfJsonConverter<global::DeepInfra.ChatCompletionToolMessage, global::DeepInfra.ChatCompletionAssistantMessage, global::DeepInfra.ChatCompletionUserMessage, global::DeepInfra.ChatCompletionSystemMessage>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<int>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.OneOfJsonConverter<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesInToolChoiceEnum?, global::DeepInfra.ResponsesFunctionToolChoice, object>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesFunctionTool, object>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.ResponsesTextFormatText, global::DeepInfra.ResponsesTextFormatJsonObject, global::DeepInfra.ResponsesTextFormatJsonSchema>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.NoulAnswer, global::DeepInfra.ChoiceAnswer, global::DeepInfra.ScoreAnswer>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AllOfJsonConverter<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AllOfJsonConverter<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::DeepInfra.JsonConverters.UnixTimestampJsonConverter());
+            options.Converters.Add(new LazyEnumJsonConverterFactory());
+        }
+
+        private static global::System.Text.Json.JsonSerializerOptions CreateDefaultOptions()
+        {
+            var options = new global::System.Text.Json.JsonSerializerOptions
+            {
+                DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
+                TypeInfoResolver = Resolver,
+            };
+            AddConverters(options);
+
+            return options;
+        }
+
+
+        private sealed class LazyEnumJsonConverterFactory : global::System.Text.Json.Serialization.JsonConverterFactory
+        {
+            public override bool CanConvert(global::System.Type typeToConvert)
+            {
+                return
+                    typeToConvert == typeof(global::DeepInfra.InceptionMemberCheckStatus)
+
+                    || typeToConvert == typeof(global::DeepInfra.InceptionMemberCheckStatus?)
+
+                    || typeToConvert == typeof(global::DeepInfra.SuspendReason)
+
+                    || typeToConvert == typeof(global::DeepInfra.SuspendReason?)
+
+                    || typeToConvert == typeof(global::DeepInfra.AgentInstanceState)
+
+                    || typeToConvert == typeof(global::DeepInfra.AgentInstanceState?)
+
+                    || typeToConvert == typeof(global::DeepInfra.AnthropicOutputConfigEffort)
+
+                    || typeToConvert == typeof(global::DeepInfra.AnthropicOutputConfigEffort?)
+
+                    || typeToConvert == typeof(global::DeepInfra.AnthropicThinkingConfigType)
+
+                    || typeToConvert == typeof(global::DeepInfra.AnthropicThinkingConfigType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy?)
+
+                    || typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormat)
+
+                    || typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormat?)
+
+                    || typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item)
+
+                    || typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item?)
+
+                    || typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat)
+
+                    || typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ChatReasoningSettingsEffort)
+
+                    || typeToConvert == typeof(global::DeepInfra.ChatReasoningSettingsEffort?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ContainerRentalStateOut)
+
+                    || typeToConvert == typeof(global::DeepInfra.ContainerRentalStateOut?)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeployGPUs)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeployGPUs?)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeployType)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeployType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype?)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsQuantization)
+
+                    || typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsQuantization?)
+
+                    || typeToConvert == typeof(global::DeepInfra.HFTasksE)
+
+                    || typeToConvert == typeof(global::DeepInfra.HFTasksE?)
+
+                    || typeToConvert == typeof(global::DeepInfra.HardwareOptionType)
+
+                    || typeToConvert == typeof(global::DeepInfra.HardwareOptionType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ImageURLDetail)
+
+                    || typeToConvert == typeof(global::DeepInfra.ImageURLDetail?)
+
+                    || typeToConvert == typeof(global::DeepInfra.InputAudioFormat)
+
+                    || typeToConvert == typeof(global::DeepInfra.InputAudioFormat?)
+
+                    || typeToConvert == typeof(global::DeepInfra.InputImagePartDetail)
+
+                    || typeToConvert == typeof(global::DeepInfra.InputImagePartDetail?)
+
+                    || typeToConvert == typeof(global::DeepInfra.InputMessageItemRole)
+
+                    || typeToConvert == typeof(global::DeepInfra.InputMessageItemRole?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ModelDocBlockKey)
+
+                    || typeToConvert == typeof(global::DeepInfra.ModelDocBlockKey?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ModelProvider)
+
+                    || typeToConvert == typeof(global::DeepInfra.ModelProvider?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIBatchesInEndpoint)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIBatchesInEndpoint?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInToolChoice)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInToolChoice?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInReasoningEffort)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInReasoningEffort?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputType)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInTask)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInTask?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInEncodingFormat)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInEncodingFormat?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIFilePurpose)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIFilePurpose?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIImagesResponseFormat)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenAIImagesResponseFormat?)
+
+                    || typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype)
+
+                    || typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype?)
+
+                    || typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsQuantization)
+
+                    || typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsQuantization?)
+
+                    || typeToConvert == typeof(global::DeepInfra.PricingType)
+
+                    || typeToConvert == typeof(global::DeepInfra.PricingType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsMode)
+
+                    || typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsMode?)
+
+                    || typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsTtl)
+
+                    || typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsTtl?)
+
+                    || typeToConvert == typeof(global::DeepInfra.RateLimitRequestState)
+
+                    || typeToConvert == typeof(global::DeepInfra.RateLimitRequestState?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ReasoningSummaryPartType)
+
+                    || typeToConvert == typeof(global::DeepInfra.ReasoningSummaryPartType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.RebalanceStatusDirection)
+
+                    || typeToConvert == typeof(global::DeepInfra.RebalanceStatusDirection?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ResponsesInToolChoiceEnum)
+
+                    || typeToConvert == typeof(global::DeepInfra.ResponsesInToolChoiceEnum?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ResponsesInTruncation)
+
+                    || typeToConvert == typeof(global::DeepInfra.ResponsesInTruncation?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ResponsesReasoningConfigEffort)
+
+                    || typeToConvert == typeof(global::DeepInfra.ResponsesReasoningConfigEffort?)
+
+                    || typeToConvert == typeof(global::DeepInfra.SchemaVariantKey)
+
+                    || typeToConvert == typeof(global::DeepInfra.SchemaVariantKey?)
+
+                    || typeToConvert == typeof(global::DeepInfra.Scope)
+
+                    || typeToConvert == typeof(global::DeepInfra.Scope?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ServiceTier)
+
+                    || typeToConvert == typeof(global::DeepInfra.ServiceTier?)
+
+                    || typeToConvert == typeof(global::DeepInfra.SourceTypeEnum)
+
+                    || typeToConvert == typeof(global::DeepInfra.SourceTypeEnum?)
+
+                    || typeToConvert == typeof(global::DeepInfra.StandardArgsKvCacheDtype)
+
+                    || typeToConvert == typeof(global::DeepInfra.StandardArgsKvCacheDtype?)
+
+                    || typeToConvert == typeof(global::DeepInfra.StandardArgsQuantization)
+
+                    || typeToConvert == typeof(global::DeepInfra.StandardArgsQuantization?)
+
+                    || typeToConvert == typeof(global::DeepInfra.TtsResponseFormat)
+
+                    || typeToConvert == typeof(global::DeepInfra.TtsResponseFormat?)
+
+                    || typeToConvert == typeof(global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType)
+
+                    || typeToConvert == typeof(global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ContainerRentalsListV1ContainersGetState)
+
+                    || typeToConvert == typeof(global::DeepInfra.ContainerRentalsListV1ContainersGetState?)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenclawListV1AgentsGetState)
+
+                    || typeToConvert == typeof(global::DeepInfra.OpenclawListV1AgentsGetState?);
+            }
+
+            public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
+                global::System.Type typeToConvert,
+                global::System.Text.Json.JsonSerializerOptions options)
+            {
+                if (typeToConvert == typeof(global::DeepInfra.InceptionMemberCheckStatus))
+                {
+                    return new global::DeepInfra.JsonConverters.InceptionMemberCheckStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InceptionMemberCheckStatus?))
+                {
+                    return new global::DeepInfra.JsonConverters.InceptionMemberCheckStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SuspendReason))
+                {
+                    return new global::DeepInfra.JsonConverters.SuspendReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SuspendReason?))
+                {
+                    return new global::DeepInfra.JsonConverters.SuspendReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.AgentInstanceState))
+                {
+                    return new global::DeepInfra.JsonConverters.AgentInstanceStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.AgentInstanceState?))
+                {
+                    return new global::DeepInfra.JsonConverters.AgentInstanceStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.AnthropicOutputConfigEffort))
+                {
+                    return new global::DeepInfra.JsonConverters.AnthropicOutputConfigEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.AnthropicOutputConfigEffort?))
+                {
+                    return new global::DeepInfra.JsonConverters.AnthropicOutputConfigEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.AnthropicThinkingConfigType))
+                {
+                    return new global::DeepInfra.JsonConverters.AnthropicThinkingConfigTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.AnthropicThinkingConfigType?))
+                {
+                    return new global::DeepInfra.JsonConverters.AnthropicThinkingConfigTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction?))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutByJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy?))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutByNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormat))
+                {
+                    return new global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormat?))
+                {
+                    return new global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostResponseFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item))
+                {
+                    return new global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1ItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1Item?))
+                {
+                    return new global::DeepInfra.JsonConverters.BodyOpenaiAudioTranscriptionsV1AudioTranscriptionsPostTimestampGranularitiesVariant1ItemNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat))
+                {
+                    return new global::DeepInfra.JsonConverters.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat?))
+                {
+                    return new global::DeepInfra.JsonConverters.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ChatReasoningSettingsEffort))
+                {
+                    return new global::DeepInfra.JsonConverters.ChatReasoningSettingsEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ChatReasoningSettingsEffort?))
+                {
+                    return new global::DeepInfra.JsonConverters.ChatReasoningSettingsEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ContainerRentalStateOut))
+                {
+                    return new global::DeepInfra.JsonConverters.ContainerRentalStateOutJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ContainerRentalStateOut?))
+                {
+                    return new global::DeepInfra.JsonConverters.ContainerRentalStateOutNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeployGPUs))
+                {
+                    return new global::DeepInfra.JsonConverters.DeployGPUsJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeployGPUs?))
+                {
+                    return new global::DeepInfra.JsonConverters.DeployGPUsNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeployType))
+                {
+                    return new global::DeepInfra.JsonConverters.DeployTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeployType?))
+                {
+                    return new global::DeepInfra.JsonConverters.DeployTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype))
+                {
+                    return new global::DeepInfra.JsonConverters.DeploymentOutStandardArgsKvCacheDtypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype?))
+                {
+                    return new global::DeepInfra.JsonConverters.DeploymentOutStandardArgsKvCacheDtypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsQuantization))
+                {
+                    return new global::DeepInfra.JsonConverters.DeploymentOutStandardArgsQuantizationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.DeploymentOutStandardArgsQuantization?))
+                {
+                    return new global::DeepInfra.JsonConverters.DeploymentOutStandardArgsQuantizationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.HFTasksE))
+                {
+                    return new global::DeepInfra.JsonConverters.HFTasksEJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.HFTasksE?))
+                {
+                    return new global::DeepInfra.JsonConverters.HFTasksENullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.HardwareOptionType))
+                {
+                    return new global::DeepInfra.JsonConverters.HardwareOptionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.HardwareOptionType?))
+                {
+                    return new global::DeepInfra.JsonConverters.HardwareOptionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ImageURLDetail))
+                {
+                    return new global::DeepInfra.JsonConverters.ImageURLDetailJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ImageURLDetail?))
+                {
+                    return new global::DeepInfra.JsonConverters.ImageURLDetailNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InputAudioFormat))
+                {
+                    return new global::DeepInfra.JsonConverters.InputAudioFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InputAudioFormat?))
+                {
+                    return new global::DeepInfra.JsonConverters.InputAudioFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InputImagePartDetail))
+                {
+                    return new global::DeepInfra.JsonConverters.InputImagePartDetailJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InputImagePartDetail?))
+                {
+                    return new global::DeepInfra.JsonConverters.InputImagePartDetailNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InputMessageItemRole))
+                {
+                    return new global::DeepInfra.JsonConverters.InputMessageItemRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.InputMessageItemRole?))
+                {
+                    return new global::DeepInfra.JsonConverters.InputMessageItemRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ModelDocBlockKey))
+                {
+                    return new global::DeepInfra.JsonConverters.ModelDocBlockKeyJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ModelDocBlockKey?))
+                {
+                    return new global::DeepInfra.JsonConverters.ModelDocBlockKeyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ModelProvider))
+                {
+                    return new global::DeepInfra.JsonConverters.ModelProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ModelProvider?))
+                {
+                    return new global::DeepInfra.JsonConverters.ModelProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIBatchesInEndpoint))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIBatchesInEndpointJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIBatchesInEndpoint?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIBatchesInEndpointNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInToolChoice))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIChatCompletionsInToolChoiceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInToolChoice?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIChatCompletionsInToolChoiceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInReasoningEffort))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIChatCompletionsInReasoningEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIChatCompletionsInReasoningEffort?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIChatCompletionsInReasoningEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputType))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInInputType?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInInputTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInTask))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInTaskJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInTask?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInTaskNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInEncodingFormat))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInEncodingFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIEmbeddingsInEncodingFormat?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIEmbeddingsInEncodingFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIFilePurpose))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIFilePurposeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIFilePurpose?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIFilePurposeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIImagesResponseFormat))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIImagesResponseFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenAIImagesResponseFormat?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenAIImagesResponseFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype))
+                {
+                    return new global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsKvCacheDtypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype?))
+                {
+                    return new global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsKvCacheDtypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsQuantization))
+                {
+                    return new global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsQuantizationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PresetConfigOutStandardArgsQuantization?))
+                {
+                    return new global::DeepInfra.JsonConverters.PresetConfigOutStandardArgsQuantizationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PricingType))
+                {
+                    return new global::DeepInfra.JsonConverters.PricingTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PricingType?))
+                {
+                    return new global::DeepInfra.JsonConverters.PricingTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsMode))
+                {
+                    return new global::DeepInfra.JsonConverters.PromptCacheOptionsModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsMode?))
+                {
+                    return new global::DeepInfra.JsonConverters.PromptCacheOptionsModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsTtl))
+                {
+                    return new global::DeepInfra.JsonConverters.PromptCacheOptionsTtlJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.PromptCacheOptionsTtl?))
+                {
+                    return new global::DeepInfra.JsonConverters.PromptCacheOptionsTtlNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.RateLimitRequestState))
+                {
+                    return new global::DeepInfra.JsonConverters.RateLimitRequestStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.RateLimitRequestState?))
+                {
+                    return new global::DeepInfra.JsonConverters.RateLimitRequestStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ReasoningSummaryPartType))
+                {
+                    return new global::DeepInfra.JsonConverters.ReasoningSummaryPartTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ReasoningSummaryPartType?))
+                {
+                    return new global::DeepInfra.JsonConverters.ReasoningSummaryPartTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.RebalanceStatusDirection))
+                {
+                    return new global::DeepInfra.JsonConverters.RebalanceStatusDirectionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.RebalanceStatusDirection?))
+                {
+                    return new global::DeepInfra.JsonConverters.RebalanceStatusDirectionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ResponsesInToolChoiceEnum))
+                {
+                    return new global::DeepInfra.JsonConverters.ResponsesInToolChoiceEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ResponsesInToolChoiceEnum?))
+                {
+                    return new global::DeepInfra.JsonConverters.ResponsesInToolChoiceEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ResponsesInTruncation))
+                {
+                    return new global::DeepInfra.JsonConverters.ResponsesInTruncationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ResponsesInTruncation?))
+                {
+                    return new global::DeepInfra.JsonConverters.ResponsesInTruncationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ResponsesReasoningConfigEffort))
+                {
+                    return new global::DeepInfra.JsonConverters.ResponsesReasoningConfigEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ResponsesReasoningConfigEffort?))
+                {
+                    return new global::DeepInfra.JsonConverters.ResponsesReasoningConfigEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SchemaVariantKey))
+                {
+                    return new global::DeepInfra.JsonConverters.SchemaVariantKeyJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SchemaVariantKey?))
+                {
+                    return new global::DeepInfra.JsonConverters.SchemaVariantKeyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.Scope))
+                {
+                    return new global::DeepInfra.JsonConverters.ScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.Scope?))
+                {
+                    return new global::DeepInfra.JsonConverters.ScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ServiceTier))
+                {
+                    return new global::DeepInfra.JsonConverters.ServiceTierJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ServiceTier?))
+                {
+                    return new global::DeepInfra.JsonConverters.ServiceTierNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SourceTypeEnum))
+                {
+                    return new global::DeepInfra.JsonConverters.SourceTypeEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SourceTypeEnum?))
+                {
+                    return new global::DeepInfra.JsonConverters.SourceTypeEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.StandardArgsKvCacheDtype))
+                {
+                    return new global::DeepInfra.JsonConverters.StandardArgsKvCacheDtypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.StandardArgsKvCacheDtype?))
+                {
+                    return new global::DeepInfra.JsonConverters.StandardArgsKvCacheDtypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.StandardArgsQuantization))
+                {
+                    return new global::DeepInfra.JsonConverters.StandardArgsQuantizationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.StandardArgsQuantization?))
+                {
+                    return new global::DeepInfra.JsonConverters.StandardArgsQuantizationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.TtsResponseFormat))
+                {
+                    return new global::DeepInfra.JsonConverters.TtsResponseFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.TtsResponseFormat?))
+                {
+                    return new global::DeepInfra.JsonConverters.TtsResponseFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType))
+                {
+                    return new global::DeepInfra.JsonConverters.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType?))
+                {
+                    return new global::DeepInfra.JsonConverters.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ContainerRentalsListV1ContainersGetState))
+                {
+                    return new global::DeepInfra.JsonConverters.ContainerRentalsListV1ContainersGetStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ContainerRentalsListV1ContainersGetState?))
+                {
+                    return new global::DeepInfra.JsonConverters.ContainerRentalsListV1ContainersGetStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenclawListV1AgentsGetState))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenclawListV1AgentsGetStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.OpenclawListV1AgentsGetState?))
+                {
+                    return new global::DeepInfra.JsonConverters.OpenclawListV1AgentsGetStateNullableJsonConverter();
+                }
+                throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
+            }
+        }
+
+        private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
+        {
+            private readonly object _gate = new();
+            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[2];
+
+            public global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(
+                global::System.Type type,
+                global::System.Text.Json.JsonSerializerOptions options)
+            {
+                for (var index = 0; index < _resolvers.Length; index++)
+                {
+                    var typeInfo = GetResolver(index).GetTypeInfo(type, options);
+                    if (typeInfo is not null)
+                    {
+                        return typeInfo;
+                    }
+                }
+
+                return null;
+            }
+
+            private global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver GetResolver(int index)
+            {
+                var resolver = global::System.Threading.Volatile.Read(ref _resolvers[index]);
+                if (resolver is not null)
+                {
+                    return resolver;
+                }
+
+                lock (_gate)
+                {
+                    return _resolvers[index] ??= CreateResolver(index);
+                }
+            }
+
+            private static global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver CreateResolver(int index)
+            {
+                return index switch
+                {
+                    0 => new SourceGenerationContextChunk0(new global::System.Text.Json.JsonSerializerOptions()),
+
+                    1 => new SourceGenerationContextChunk1(new global::System.Text.Json.JsonSerializerOptions()),
+                    _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
+                };
+            }
+        }
     }
 }
