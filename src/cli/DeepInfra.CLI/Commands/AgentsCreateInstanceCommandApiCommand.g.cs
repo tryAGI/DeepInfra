@@ -10,7 +10,7 @@ internal static partial class AgentsCreateInstanceCommandApiCommand
     private static Argument<string> NameOption { get; } = new(
         name: @"name")
     {
-        Description = @"Instance name",
+        Description = @"Instance name. Name can contain letters, digits, spaces, dots, underscores and hyphens, and must start with a letter or digit.",
     };
 
     private static Option<string?> XiApiKey { get; } = new(

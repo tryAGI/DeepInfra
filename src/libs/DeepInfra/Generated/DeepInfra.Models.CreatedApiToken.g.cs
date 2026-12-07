@@ -56,6 +56,20 @@ namespace DeepInfra
         public global::System.Collections.Generic.IList<global::DeepInfra.Scope>? Scopes { get; set; }
 
         /// <summary>
+        /// a disabled key is refused until re-enabled from the dashboard<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("disabled")]
+        public bool? Disabled { get; set; }
+
+        /// <summary>
+        /// the key's disables and re-enables, oldest first<br/>
+        /// Default Value: []
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("status_events")]
+        public global::System.Collections.Generic.IList<global::DeepInfra.ApiTokenStatusEventOut>? StatusEvents { get; set; }
+
+        /// <summary>
         /// the secret; this reply is the only place it is ever returned
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("token")]
@@ -90,6 +104,14 @@ namespace DeepInfra
         /// what the key may do<br/>
         /// Default Value: []
         /// </param>
+        /// <param name="disabled">
+        /// a disabled key is refused until re-enabled from the dashboard<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="statusEvents">
+        /// the key's disables and re-enables, oldest first<br/>
+        /// Default Value: []
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -101,7 +123,9 @@ namespace DeepInfra
             global::System.Collections.Generic.IList<string>? allowedIps,
             string? prefix,
             string? fragment,
-            global::System.Collections.Generic.IList<global::DeepInfra.Scope>? scopes)
+            global::System.Collections.Generic.IList<global::DeepInfra.Scope>? scopes,
+            bool? disabled,
+            global::System.Collections.Generic.IList<global::DeepInfra.ApiTokenStatusEventOut>? statusEvents)
         {
             this.CreatedAt = createdAt;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
@@ -110,6 +134,8 @@ namespace DeepInfra
             this.Prefix = prefix;
             this.Fragment = fragment;
             this.Scopes = scopes;
+            this.Disabled = disabled;
+            this.StatusEvents = statusEvents;
             this.Token = token ?? throw new global::System.ArgumentNullException(nameof(token));
         }
 

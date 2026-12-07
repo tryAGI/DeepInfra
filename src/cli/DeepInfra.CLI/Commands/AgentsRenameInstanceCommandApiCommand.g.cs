@@ -28,7 +28,7 @@ internal static partial class AgentsRenameInstanceCommandApiCommand
     private static Option<string> NameOption { get; } = new(
         name: @"--name")
     {
-        Description = @"Instance name",
+        Description = @"Instance name. Name can contain letters, digits, spaces, dots, underscores and hyphens, and must start with a letter or digit.",
         Required = true,
     };
 

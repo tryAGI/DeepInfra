@@ -9,7 +9,7 @@ namespace DeepInfra
     public sealed partial class AgentCreateIn
     {
         /// <summary>
-        /// Instance name
+        /// Instance name. Name can contain letters, digits, spaces, dots, underscores and hyphens, and must start with a letter or digit.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -39,7 +39,7 @@ namespace DeepInfra
         /// Initializes a new instance of the <see cref="AgentCreateIn" /> class.
         /// </summary>
         /// <param name="name">
-        /// Instance name
+        /// Instance name. Name can contain letters, digits, spaces, dots, underscores and hyphens, and must start with a letter or digit.
         /// </param>
         /// <param name="agentTypeId">
         /// Agent type identifier<br/>

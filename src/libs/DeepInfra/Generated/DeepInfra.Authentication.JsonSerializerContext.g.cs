@@ -30,9 +30,13 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTimeOffset))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.Scope>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Scope), TypeInfoPropertyName = "Scope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.ApiTokenStatusEventOut>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenScopeOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenScopesIn))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutAction), TypeInfoPropertyName = "ApiTokenStatusEventOutAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutBy), TypeInfoPropertyName = "ApiTokenStatusEventOutBy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenVercelExportBodyIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.CreatedApiToken))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.InspectScopedJWTOut))]
@@ -49,10 +53,13 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTimeOffset?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Scope?), TypeInfoPropertyName = "NullableScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutAction?), TypeInfoPropertyName = "NullableApiTokenStatusEventOutAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ApiTokenStatusEventOutBy?), TypeInfoPropertyName = "NullableApiTokenStatusEventOutBy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ValidationError>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.Scope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ApiTokenStatusEventOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ApiToken>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ApiTokenScopeOut>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.SshKeyOut>))]
@@ -137,7 +144,15 @@ namespace DeepInfra
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::DeepInfra.Scope)
+                    typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction?)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy)
+
+                    || typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy?)
+
+                    || typeToConvert == typeof(global::DeepInfra.Scope)
 
                     || typeToConvert == typeof(global::DeepInfra.Scope?);
             }
@@ -146,6 +161,26 @@ namespace DeepInfra
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutAction?))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutByJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.ApiTokenStatusEventOutBy?))
+                {
+                    return new global::DeepInfra.JsonConverters.ApiTokenStatusEventOutByNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::DeepInfra.Scope))
                 {
                     return new global::DeepInfra.JsonConverters.ScopeJsonConverter();
