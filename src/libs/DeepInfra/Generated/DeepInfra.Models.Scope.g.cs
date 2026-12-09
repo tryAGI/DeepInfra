@@ -43,10 +43,6 @@ namespace DeepInfra
         /// <summary>
         ///
         /// </summary>
-        Compute_containers,
-        /// <summary>
-        ///
-        /// </summary>
         Compute_sandbox,
         /// <summary>
         ///
@@ -106,7 +102,6 @@ namespace DeepInfra
                 Scope.Batch => "batch",
                 Scope.Billing_read => "billing:read",
                 Scope.Compute_agents => "compute:agents",
-                Scope.Compute_containers => "compute:containers",
                 Scope.Compute_sandbox => "compute:sandbox",
                 Scope.Inference => "inference",
                 Scope.Lora => "lora",
@@ -135,7 +130,6 @@ namespace DeepInfra
                 "batch" => Scope.Batch,
                 "billing:read" => Scope.Billing_read,
                 "compute:agents" => Scope.Compute_agents,
-                "compute:containers" => Scope.Compute_containers,
                 "compute:sandbox" => Scope.Compute_sandbox,
                 "inference" => Scope.Inference,
                 "lora" => Scope.Lora,

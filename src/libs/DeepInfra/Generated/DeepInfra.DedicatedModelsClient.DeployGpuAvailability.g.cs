@@ -57,7 +57,7 @@ namespace DeepInfra
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::DeepInfra.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::DeepInfra.DeployGPUAvailability> DeployGpuAvailabilityAsync(
+        public async global::System.Threading.Tasks.Task<global::DeepInfra.DeployLLMGPUAvailability> DeployGpuAvailabilityAsync(
             string? source = default,
             string? baseModel = default,
             string? xiApiKey = default,
@@ -86,7 +86,7 @@ namespace DeepInfra
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::DeepInfra.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeployGPUAvailability>> DeployGpuAvailabilityAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeployLLMGPUAvailability>> DeployGpuAvailabilityAsResponseAsync(
             string? source = default,
             string? baseModel = default,
             string? xiApiKey = default,
@@ -424,9 +424,9 @@ namespace DeepInfra
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::DeepInfra.DeployGPUAvailability.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::DeepInfra.DeployLLMGPUAvailability.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeployGPUAvailability>(
+                                    return new global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeployLLMGPUAvailability>(
                                         statusCode: __response.StatusCode,
                                         headers: global::DeepInfra.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -456,9 +456,9 @@ namespace DeepInfra
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::DeepInfra.DeployGPUAvailability.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::DeepInfra.DeployLLMGPUAvailability.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeployGPUAvailability>(
+                                    return new global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeployLLMGPUAvailability>(
                                         statusCode: __response.StatusCode,
                                         headers: global::DeepInfra.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,

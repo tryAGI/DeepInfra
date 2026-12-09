@@ -96,11 +96,6 @@ namespace DeepInfra
         public FilesBatchesClient FilesBatches { get; }
 
         /// <summary>
-        /// Rent dedicated GPU containers.
-        /// </summary>
-        public GpuRentalsClient GpuRentals { get; }
-
-        /// <summary>
         /// Generate, edit, and create variations of images.
         /// </summary>
         public ImageGenerationClient ImageGeneration { get; }

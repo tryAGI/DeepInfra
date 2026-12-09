@@ -22,7 +22,6 @@ internal static partial class ApiCommand
                          command.Subcommands.Add(DedicatedModelsApiGroupCommand.Create());
                          command.Subcommands.Add(EmbeddingsApiGroupCommand.Create());
                          command.Subcommands.Add(FilesBatchesApiGroupCommand.Create());
-                         command.Subcommands.Add(GPURentalsApiGroupCommand.Create());
                          command.Subcommands.Add(ImageGenerationApiGroupCommand.Create());
                          command.Subcommands.Add(InferenceApiGroupCommand.Create());
                          command.Subcommands.Add(LogsMetricsApiGroupCommand.Create());
