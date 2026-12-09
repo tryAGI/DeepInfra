@@ -138,15 +138,6 @@ namespace DeepInfra
         };
 
         /// <summary>
-        /// Rent dedicated GPU containers.
-        /// </summary>
-        public GpuRentalsClient GpuRentals => new GpuRentalsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
-        {
-            ReadResponseAsString = ReadResponseAsString,
-            JsonSerializerContextProvider = JsonSerializerContextProvider,
-        };
-
-        /// <summary>
         /// Generate, edit, and create variations of images.
         /// </summary>
         public ImageGenerationClient ImageGeneration => new ImageGenerationClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)

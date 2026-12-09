@@ -44,7 +44,7 @@ namespace DeepInfra
         public required string Task { get; set; }
 
         /// <summary>
-        /// Status
+        /// Status; `stopping` while a Stop is recorded but the deployment's pods are not gone yet
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -114,6 +114,13 @@ namespace DeepInfra
         public global::DeepInfra.DeployRollout? Rollout { get; set; }
 
         /// <summary>
+        /// Replicas and engine args are fixed by the deployment's configuration and can't be updated; deploy a new one to change them<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fixed_config")]
+        public bool? FixedConfig { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -135,7 +142,7 @@ namespace DeepInfra
         /// Task
         /// </param>
         /// <param name="status">
-        /// Status
+        /// Status; `stopping` while a Stop is recorded but the deployment's pods are not gone yet
         /// </param>
         /// <param name="failReason">
         /// Failure reason
@@ -170,6 +177,10 @@ namespace DeepInfra
         /// <param name="rollout">
         /// Per-instance rollout progress of the current config
         /// </param>
+        /// <param name="fixedConfig">
+        /// Replicas and engine args are fixed by the deployment's configuration and can't be updated; deploy a new one to change them<br/>
+        /// Default Value: false
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -189,7 +200,8 @@ namespace DeepInfra
             global::DeepInfra.DeploymentOutStandardArgs? standardArgs,
             global::System.Collections.Generic.IList<string>? extraArgs,
             string? updateError,
-            global::DeepInfra.DeployRollout? rollout)
+            global::DeepInfra.DeployRollout? rollout,
+            bool? fixedConfig)
         {
             this.Type = type;
             this.DeployId = deployId ?? throw new global::System.ArgumentNullException(nameof(deployId));
@@ -207,6 +219,7 @@ namespace DeepInfra
             this.ExtraArgs = extraArgs;
             this.UpdateError = updateError;
             this.Rollout = rollout;
+            this.FixedConfig = fixedConfig;
         }
 
         /// <summary>
