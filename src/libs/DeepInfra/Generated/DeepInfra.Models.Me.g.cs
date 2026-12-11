@@ -170,6 +170,12 @@ namespace DeepInfra
         public string? TeamDisplayName { get; set; }
 
         /// <summary>
+        /// False when the team owner is a deepinfra account with an unverified email, which blocks team invites; null outside a team
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("team_owner_email_verified")]
+        public bool? TeamOwnerEmailVerified { get; set; }
+
+        /// <summary>
         /// Default Value: true
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("is_team_upgrade_enabled")]
@@ -278,6 +284,9 @@ namespace DeepInfra
         /// </param>
         /// <param name="teamRole"></param>
         /// <param name="teamDisplayName"></param>
+        /// <param name="teamOwnerEmailVerified">
+        /// False when the team owner is a deepinfra account with an unverified email, which blocks team invites; null outside a team
+        /// </param>
         /// <param name="isTeamUpgradeEnabled">
         /// Default Value: true
         /// </param>
@@ -325,6 +334,7 @@ namespace DeepInfra
             bool? isTeamOwner,
             string? teamRole,
             string? teamDisplayName,
+            bool? teamOwnerEmailVerified,
             bool? isTeamUpgradeEnabled,
             global::DeepInfra.MeVercelConnection? vercelConnection,
             bool? googleLinked,
@@ -357,6 +367,7 @@ namespace DeepInfra
             this.IsTeamOwner = isTeamOwner;
             this.TeamRole = teamRole;
             this.TeamDisplayName = teamDisplayName;
+            this.TeamOwnerEmailVerified = teamOwnerEmailVerified;
             this.IsTeamUpgradeEnabled = isTeamUpgradeEnabled;
             this.VercelConnection = vercelConnection;
             this.GoogleLinked = googleLinked;
