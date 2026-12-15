@@ -115,6 +115,10 @@ namespace DeepInfra
         /// <summary>
         ///
         /// </summary>
+        VoiceAgent,
+        /// <summary>
+        ///
+        /// </summary>
         WebSearch,
         /// <summary>
         ///
@@ -164,6 +168,7 @@ namespace DeepInfra
                 HFTasksE.TextToVideo => "text-to-video",
                 HFTasksE.Text2textGeneration => "text2text-generation",
                 HFTasksE.TokenClassification => "token-classification",
+                HFTasksE.VoiceAgent => "voice-agent",
                 HFTasksE.WebSearch => "web-search",
                 HFTasksE.WorldModel => "world-model",
                 HFTasksE.ZeroShotImageClassification => "zero-shot-image-classification",
@@ -203,6 +208,7 @@ namespace DeepInfra
                 "text-to-video" => HFTasksE.TextToVideo,
                 "text2text-generation" => HFTasksE.Text2textGeneration,
                 "token-classification" => HFTasksE.TokenClassification,
+                "voice-agent" => HFTasksE.VoiceAgent,
                 "web-search" => HFTasksE.WebSearch,
                 "world-model" => HFTasksE.WorldModel,
                 "zero-shot-image-classification" => HFTasksE.ZeroShotImageClassification,
