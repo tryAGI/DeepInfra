@@ -698,983 +698,991 @@ namespace DeepInfra
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentLogQueryOut? Type165 { get; set; }
+        public global::DeepInfra.DeploymentLogPodsOut? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>>? Type166 { get; set; }
+        public global::DeepInfra.DeploymentLogQueryOut? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? Type167 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>>? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentMainStatsOut? Type168 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentOut? Type169 { get; set; }
+        public global::DeepInfra.DeploymentMainStatsOut? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentOutStandardArgs? Type170 { get; set; }
+        public global::DeepInfra.DeploymentOut? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype? Type171 { get; set; }
+        public global::DeepInfra.DeploymentOutStandardArgs? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentOutStandardArgsQuantization? Type172 { get; set; }
+        public global::DeepInfra.DeploymentOutStandardArgsKvCacheDtype? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeploymentStatsOut? Type173 { get; set; }
+        public global::DeepInfra.DeploymentOutStandardArgsQuantization? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DetailedDeploymentStatsOut? Type174 { get; set; }
+        public global::DeepInfra.DeploymentStatsOut? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.LLMDeploymentStatsOut? Type175 { get; set; }
+        public global::DeepInfra.DetailedDeploymentStatsOut? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.EmbeddingsDeploymentStatsOut? Type176 { get; set; }
+        public global::DeepInfra.LLMDeploymentStatsOut? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.TimeDeploymentStatsOut? Type177 { get; set; }
+        public global::DeepInfra.EmbeddingsDeploymentStatsOut? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DetokenizeIn? Type178 { get; set; }
+        public global::DeepInfra.TimeDeploymentStatsOut? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<int>? Type179 { get; set; }
+        public global::DeepInfra.DetokenizeIn? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DetokenizeOut? Type180 { get; set; }
+        public global::System.Collections.Generic.IList<int>? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DisplayNameIn? Type181 { get; set; }
+        public global::DeepInfra.DetokenizeOut? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ElevenLabsTextToSpeechIn? Type182 { get; set; }
+        public global::DeepInfra.DisplayNameIn? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.TtsResponseFormat? Type183 { get; set; }
+        public global::DeepInfra.ElevenLabsTextToSpeechIn? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.EmailsOut? Type184 { get; set; }
+        public global::DeepInfra.TtsResponseFormat? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.FAQEntryOut? Type185 { get; set; }
+        public global::DeepInfra.EmailsOut? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.FeedbackIn? Type186 { get; set; }
+        public global::DeepInfra.FAQEntryOut? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.FunctionDefinition? Type187 { get; set; }
+        public global::DeepInfra.FeedbackIn? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.FunctionTool? Type188 { get; set; }
+        public global::DeepInfra.FunctionDefinition? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.GetVoicesOut? Type189 { get; set; }
+        public global::DeepInfra.FunctionTool? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.Voice>? Type190 { get; set; }
+        public global::DeepInfra.GetVoicesOut? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.Voice? Type191 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.Voice>? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.GpuPoolOut? Type192 { get; set; }
+        public global::DeepInfra.Voice? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.GpuPoolPendingRequestOut? Type193 { get; set; }
+        public global::DeepInfra.GpuPoolOut? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.GpuPoolRejectionOut? Type194 { get; set; }
+        public global::DeepInfra.GpuPoolPendingRequestOut? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.GpuPoolRequestIn? Type195 { get; set; }
+        public global::DeepInfra.GpuPoolRejectionOut? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.GpuTypesOut? Type196 { get; set; }
+        public global::DeepInfra.GpuPoolRequestIn? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.DeployGPUs>? Type197 { get; set; }
+        public global::DeepInfra.GpuTypesOut? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HFModel? Type198 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.DeployGPUs>? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HFTasksE? Type199 { get; set; }
+        public global::DeepInfra.HFModel? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HardwareOption? Type200 { get; set; }
+        public global::DeepInfra.HFTasksE? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HardwareOptionType? Type201 { get; set; }
+        public global::DeepInfra.HardwareOption? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.HardwarePricingServerless, global::DeepInfra.HardwarePricingDedicated>? Type202 { get; set; }
+        public global::DeepInfra.HardwareOptionType? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HardwarePricingServerless? Type203 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.HardwarePricingServerless, global::DeepInfra.HardwarePricingDedicated>? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HardwarePricingDedicated? Type204 { get; set; }
+        public global::DeepInfra.HardwarePricingServerless? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.HardwareResponse? Type205 { get; set; }
+        public global::DeepInfra.HardwarePricingDedicated? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.HardwareOption>? Type206 { get; set; }
+        public global::DeepInfra.HardwareResponse? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ImageURLDetail? Type207 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.HardwareOption>? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputAudioFormat? Type208 { get; set; }
+        public global::DeepInfra.ImageURLDetail? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputFilePart? Type209 { get; set; }
+        public global::DeepInfra.InputAudioFormat? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputFunctionCallItem? Type210 { get; set; }
+        public global::DeepInfra.InputFilePart? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputFunctionCallOutputItem? Type211 { get; set; }
+        public global::DeepInfra.InputFunctionCallItem? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>>? Type212 { get; set; }
+        public global::DeepInfra.InputFunctionCallOutputItem? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>? Type213 { get; set; }
+        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>>? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>? Type214 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>>? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputTextPart? Type215 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart>? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputImagePart? Type216 { get; set; }
+        public global::DeepInfra.InputTextPart? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputImagePartDetail? Type217 { get; set; }
+        public global::DeepInfra.InputImagePart? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputMessageItem? Type218 { get; set; }
+        public global::DeepInfra.InputImagePartDetail? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputMessageItemRole? Type219 { get; set; }
+        public global::DeepInfra.InputMessageItem? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>>? Type220 { get; set; }
+        public global::DeepInfra.InputMessageItemRole? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>? Type221 { get; set; }
+        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>>? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>? Type222 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>>? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OutputTextPart? Type223 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.InputTextPart, global::DeepInfra.InputImagePart, global::DeepInfra.InputFilePart, global::DeepInfra.OutputTextPart>? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputReasoningItem? Type224 { get; set; }
+        public global::DeepInfra.OutputTextPart? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.ReasoningSummaryPart>? Type225 { get; set; }
+        public global::DeepInfra.InputReasoningItem? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ReasoningSummaryPart? Type226 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.ReasoningSummaryPart>? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InspectScopedJWTOut? Type227 { get; set; }
+        public global::DeepInfra.ReasoningSummaryPart? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.JsonObjectResponseFormat? Type228 { get; set; }
+        public global::DeepInfra.InspectScopedJWTOut? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.JsonSchema? Type229 { get; set; }
+        public global::DeepInfra.JsonObjectResponseFormat? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.JsonSchemaResponseFormat? Type230 { get; set; }
+        public global::DeepInfra.JsonSchema? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ListModelsResponse? Type231 { get; set; }
+        public global::DeepInfra.JsonSchemaResponseFormat? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.DeepinfraDeepapiSystemoneWireModelMetadata>? Type232 { get; set; }
+        public global::DeepInfra.ListModelsResponse? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeepinfraDeepapiSystemoneWireModelMetadata? Type233 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.DeepinfraDeepapiSystemoneWireModelMetadata>? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.LogQueryOut? Type234 { get; set; }
+        public global::DeepInfra.DeepinfraDeepapiSystemoneWireModelMetadata? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.Me? Type235 { get; set; }
+        public global::DeepInfra.LogQueryOut? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.MeVercelConnection? Type236 { get; set; }
+        public global::DeepInfra.Me? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.MeIn? Type237 { get; set; }
+        public global::DeepInfra.MeEmailVerificationBlockedBy? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.MediaIoKwargs? Type238 { get; set; }
+        public global::DeepInfra.MeVercelConnection? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.VideoDecodeOptions? Type239 { get; set; }
+        public global::DeepInfra.MeIn? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelDocBlock? Type240 { get; set; }
+        public global::DeepInfra.MediaIoKwargs? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelDocBlockKey? Type241 { get; set; }
+        public global::DeepInfra.VideoDecodeOptions? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelFamilyOut? Type242 { get; set; }
+        public global::DeepInfra.ModelDocBlock? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.PricingPageSectionOut>? Type243 { get; set; }
+        public global::DeepInfra.ModelDocBlockKey? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PricingPageSectionOut? Type244 { get; set; }
+        public global::DeepInfra.ModelFamilyOut? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.FAQEntryOut>? Type245 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.PricingPageSectionOut>? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelFieldInfo? Type246 { get; set; }
+        public global::DeepInfra.PricingPageSectionOut? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelInfoOut? Type247 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.FAQEntryOut>? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.ModelFieldInfo>? Type248 { get; set; }
+        public global::DeepInfra.ModelFieldInfo? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingTime? Type249 { get; set; }
+        public global::DeepInfra.ModelInfoOut? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingUptime? Type250 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.ModelFieldInfo>? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingTokens? Type251 { get; set; }
+        public global::DeepInfra.ModelPricingTime? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingInputLength? Type252 { get; set; }
+        public global::DeepInfra.ModelPricingUptime? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingInputTokens? Type253 { get; set; }
+        public global::DeepInfra.ModelPricingTokens? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingInputCharacterLength? Type254 { get; set; }
+        public global::DeepInfra.ModelPricingInputLength? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingImageUnits? Type255 { get; set; }
+        public global::DeepInfra.ModelPricingInputTokens? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingOutputLength? Type256 { get; set; }
+        public global::DeepInfra.ModelPricingInputCharacterLength? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPricingFrameUnits? Type257 { get; set; }
+        public global::DeepInfra.ModelPricingImageUnits? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.ModelDocBlock>? Type258 { get; set; }
+        public global::DeepInfra.ModelPricingOutputLength? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.SchemaVariant>? Type259 { get; set; }
+        public global::DeepInfra.ModelPricingFrameUnits? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SchemaVariant? Type260 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.ModelDocBlock>? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelMetaIn? Type261 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.SchemaVariant>? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelNameSuggestionOut? Type262 { get; set; }
+        public global::DeepInfra.SchemaVariant? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelOut? Type263 { get; set; }
+        public global::DeepInfra.ModelMetaIn? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ServiceTierTokenPrices? Type264 { get; set; }
+        public global::DeepInfra.ModelNameSuggestionOut? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ModelPublicityIn? Type265 { get; set; }
+        public global::DeepInfra.ModelOut? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.NoulAnswer? Type266 { get; set; }
+        public global::DeepInfra.ServiceTierTokenPrices? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIBatchesIn? Type267 { get; set; }
+        public global::DeepInfra.ModelPublicityIn? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIBatchesInEndpoint? Type268 { get; set; }
+        public global::DeepInfra.NoulAnswer? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type269 { get; set; }
+        public global::DeepInfra.OpenAIBatchesIn? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIBatchesOut? Type270 { get; set; }
+        public global::DeepInfra.OpenAIBatchesInEndpoint? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIChatCompletionsIn? Type271 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OneOf<global::DeepInfra.ChatCompletionToolMessage, global::DeepInfra.ChatCompletionAssistantMessage, global::DeepInfra.ChatCompletionUserMessage, global::DeepInfra.ChatCompletionSystemMessage>? Type272 { get; set; }
+        public global::DeepInfra.OpenAIBatchesOut? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<string>>? Type273 { get; set; }
+        public global::DeepInfra.OpenAIChatCompletionsIn? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.FunctionTool>? Type274 { get; set; }
+        public global::DeepInfra.OneOf<global::DeepInfra.ChatCompletionToolMessage, global::DeepInfra.ChatCompletionAssistantMessage, global::DeepInfra.ChatCompletionUserMessage, global::DeepInfra.ChatCompletionSystemMessage>? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>? Type275 { get; set; }
+        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<string>>? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIChatCompletionsInToolChoice? Type276 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.FunctionTool>? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>? Type277 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.TextResponseFormat? Type278 { get; set; }
+        public global::DeepInfra.OpenAIChatCompletionsInToolChoice? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RegexResponseFormat? Type279 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.StreamOptions? Type280 { get; set; }
+        public global::DeepInfra.TextResponseFormat? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIChatCompletionsInReasoningEffort? Type281 { get; set; }
+        public global::DeepInfra.RegexResponseFormat? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PromptCacheOptions? Type282 { get; set; }
+        public global::DeepInfra.StreamOptions? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAICompletionsIn? Type283 { get; set; }
+        public global::DeepInfra.OpenAIChatCompletionsInReasoningEffort? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<int>>? Type284 { get; set; }
+        public global::DeepInfra.PromptCacheOptions? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIEmbeddingsIn? Type285 { get; set; }
+        public global::DeepInfra.OpenAICompletionsIn? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>>? Type286 { get; set; }
+        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<int>>? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>? Type287 { get; set; }
+        public global::DeepInfra.OpenAIEmbeddingsIn? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>? Type288 { get; set; }
+        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>>? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>? Type289 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>>? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.InputVariant2ItemVariant2Item? Type290 { get; set; }
+        public global::DeepInfra.AnyOf<string, global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>>? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminator? Type291 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.InputVariant2ItemVariant2Item>? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType? Type292 { get; set; }
+        public global::DeepInfra.InputVariant2ItemVariant2Item? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIEmbeddingsInInputType? Type293 { get; set; }
+        public global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminator? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIEmbeddingsInTask? Type294 { get; set; }
+        public global::DeepInfra.OpenAIEmbeddingsInInputVariant2ItemVariant2ItemDiscriminatorType? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIEmbeddingsInEncodingFormat? Type295 { get; set; }
+        public global::DeepInfra.OpenAIEmbeddingsInInputType? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIFile? Type296 { get; set; }
+        public global::DeepInfra.OpenAIEmbeddingsInTask? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIFilePurpose? Type297 { get; set; }
+        public global::DeepInfra.OpenAIEmbeddingsInEncodingFormat? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIImageData? Type298 { get; set; }
+        public global::DeepInfra.OpenAIFile? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIImagesGenerationsIn? Type299 { get; set; }
+        public global::DeepInfra.OpenAIFilePurpose? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIImagesOut? Type300 { get; set; }
+        public global::DeepInfra.OpenAIImageData? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.OpenAIImageData>? Type301 { get; set; }
+        public global::DeepInfra.OpenAIImagesGenerationsIn? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIModelOut? Type302 { get; set; }
+        public global::DeepInfra.OpenAIImagesOut? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.DeepinfraDeepapiModelsModelMetadata? Type303 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.OpenAIImageData>? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAIModelsOut? Type304 { get; set; }
+        public global::DeepInfra.OpenAIModelOut? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.OpenAIModelOut>? Type305 { get; set; }
+        public global::DeepInfra.DeepinfraDeepapiModelsModelMetadata? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenAITextToSpeechIn? Type306 { get; set; }
+        public global::DeepInfra.OpenAIModelsOut? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenClawLaunchTokenOut? Type307 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.OpenAIModelOut>? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenRouterModelsOut? Type308 { get; set; }
+        public global::DeepInfra.OpenAITextToSpeechIn? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PresetConfigOut? Type309 { get; set; }
+        public global::DeepInfra.OpenClawLaunchTokenOut? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PresetConfigOutStandardArgs? Type310 { get; set; }
+        public global::DeepInfra.OpenRouterModelsOut? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype? Type311 { get; set; }
+        public global::DeepInfra.PresetConfigOut? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PresetConfigOutStandardArgsQuantization? Type312 { get; set; }
+        public global::DeepInfra.PresetConfigOutStandardArgs? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PricingPageEntryOut? Type313 { get; set; }
+        public global::DeepInfra.PresetConfigOutStandardArgsKvCacheDtype? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PricingType? Type314 { get; set; }
+        public global::DeepInfra.PresetConfigOutStandardArgsQuantization? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.PricingPageEntryOut>? Type315 { get; set; }
+        public global::DeepInfra.PricingPageEntryOut? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PromptCacheOptionsMode? Type316 { get; set; }
+        public global::DeepInfra.PricingType? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.PromptCacheOptionsTtl? Type317 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.PricingPageEntryOut>? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RateLimitOut? Type318 { get; set; }
+        public global::DeepInfra.PromptCacheOptionsMode? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RateLimitRequestIn? Type319 { get; set; }
+        public global::DeepInfra.PromptCacheOptionsTtl? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ReasoningSummaryPartType? Type320 { get; set; }
+        public global::DeepInfra.RateLimitOut? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceCancelIn? Type321 { get; set; }
+        public global::DeepInfra.RateLimitRequestIn? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceCancelOut? Type322 { get; set; }
+        public global::DeepInfra.ReasoningSummaryPartType? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceIn? Type323 { get; set; }
+        public global::DeepInfra.RebalanceCancelIn? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceOut? Type324 { get; set; }
+        public global::DeepInfra.RebalanceCancelOut? Type324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceStatus? Type325 { get; set; }
+        public global::DeepInfra.RebalanceIn? Type325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceStatusDirection? Type326 { get; set; }
+        public global::DeepInfra.RebalanceOut? Type326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RebalanceStatusOut? Type327 { get; set; }
+        public global::DeepInfra.RebalanceStatus? Type327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.RebalanceStatus>? Type328 { get; set; }
+        public global::DeepInfra.RebalanceStatusDirection? Type328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RequestCostItem? Type329 { get; set; }
+        public global::DeepInfra.RebalanceStatusOut? Type329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RequestCostQuery? Type330 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.RebalanceStatus>? Type330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.RequestCostResponse? Type331 { get; set; }
+        public global::DeepInfra.RequestCostItem? Type331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.RequestCostItem>? Type332 { get; set; }
+        public global::DeepInfra.RequestCostQuery? Type332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesFunctionTool? Type333 { get; set; }
+        public global::DeepInfra.RequestCostResponse? Type333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesFunctionToolChoice? Type334 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.RequestCostItem>? Type334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesIn? Type335 { get; set; }
+        public global::DeepInfra.ResponsesFunctionTool? Type335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OneOf<string, global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>>? Type336 { get; set; }
+        public global::DeepInfra.ResponsesFunctionToolChoice? Type336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>? Type337 { get; set; }
+        public global::DeepInfra.ResponsesIn? Type337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>? Type338 { get; set; }
+        public global::DeepInfra.OneOf<string, global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>>? Type338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>>? Type339 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>>? Type339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>? Type340 { get; set; }
+        public global::DeepInfra.OneOf<global::DeepInfra.InputMessageItem, global::DeepInfra.InputFunctionCallItem, global::DeepInfra.InputFunctionCallOutputItem, global::DeepInfra.InputReasoningItem>? Type340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesWebSearchTool? Type341 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>>? Type341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesNamespaceTool? Type342 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, global::DeepInfra.ResponsesWebSearchTool, global::DeepInfra.ResponsesNamespaceTool, object>? Type342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesInToolChoiceEnum?, global::DeepInfra.ResponsesFunctionToolChoice, object>? Type343 { get; set; }
+        public global::DeepInfra.ResponsesWebSearchTool? Type343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesInToolChoiceEnum? Type344 { get; set; }
+        public global::DeepInfra.ResponsesNamespaceTool? Type344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesTextConfig? Type345 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesInToolChoiceEnum?, global::DeepInfra.ResponsesFunctionToolChoice, object>? Type345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesReasoningConfig? Type346 { get; set; }
+        public global::DeepInfra.ResponsesInToolChoiceEnum? Type346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesInTruncation? Type347 { get; set; }
+        public global::DeepInfra.ResponsesTextConfig? Type347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, object>>? Type348 { get; set; }
+        public global::DeepInfra.ResponsesReasoningConfig? Type348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, object>? Type349 { get; set; }
+        public global::DeepInfra.ResponsesInTruncation? Type349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesReasoningConfigEffort? Type350 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, object>>? Type350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesTextFormatText, global::DeepInfra.ResponsesTextFormatJsonObject, global::DeepInfra.ResponsesTextFormatJsonSchema>? Type351 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesFunctionTool, object>? Type351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesTextFormatText? Type352 { get; set; }
+        public global::DeepInfra.ResponsesReasoningConfigEffort? Type352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesTextFormatJsonObject? Type353 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.ResponsesTextFormatText, global::DeepInfra.ResponsesTextFormatJsonObject, global::DeepInfra.ResponsesTextFormatJsonSchema>? Type353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ResponsesTextFormatJsonSchema? Type354 { get; set; }
+        public global::DeepInfra.ResponsesTextFormatText? Type354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SandboxCreateIn? Type355 { get; set; }
+        public global::DeepInfra.ResponsesTextFormatJsonObject? Type355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SandboxCreateOut? Type356 { get; set; }
+        public global::DeepInfra.ResponsesTextFormatJsonSchema? Type356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SandboxExecIn? Type357 { get; set; }
+        public global::DeepInfra.SandboxCreateIn? Type357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SandboxOut? Type358 { get; set; }
+        public global::DeepInfra.SandboxCreateOut? Type358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SandboxPlanOut? Type359 { get; set; }
+        public global::DeepInfra.SandboxExecIn? Type359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SchemaOut? Type360 { get; set; }
+        public global::DeepInfra.SandboxOut? Type360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SchemaVariantKey? Type361 { get; set; }
+        public global::DeepInfra.SandboxPlanOut? Type361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ScopedJWTIn? Type362 { get; set; }
+        public global::DeepInfra.SchemaOut? Type362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ScopedJWTOut? Type363 { get; set; }
+        public global::DeepInfra.SchemaVariantKey? Type363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.ScoreAnswer? Type364 { get; set; }
+        public global::DeepInfra.ScopedJWTIn? Type364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SourceTypeEnum? Type365 { get; set; }
+        public global::DeepInfra.ScopedJWTOut? Type365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SshKeyIn? Type366 { get; set; }
+        public global::DeepInfra.ScoreAnswer? Type366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SshKeyOut? Type367 { get; set; }
+        public global::DeepInfra.SourceTypeEnum? Type367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.StandardArgsKvCacheDtype? Type368 { get; set; }
+        public global::DeepInfra.SshKeyIn? Type368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.StandardArgsQuantization? Type369 { get; set; }
+        public global::DeepInfra.SshKeyOut? Type369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemOneResponse? Type370 { get; set; }
+        public global::DeepInfra.StandardArgsKvCacheDtype? Type370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<global::DeepInfra.NoulAnswer, global::DeepInfra.ChoiceAnswer, global::DeepInfra.ScoreAnswer>? Type371 { get; set; }
+        public global::DeepInfra.StandardArgsQuantization? Type371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.Usage? Type372 { get; set; }
+        public global::DeepInfra.SystemOneResponse? Type372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.TokenizeIn? Type373 { get; set; }
+        public global::DeepInfra.AnyOf<global::DeepInfra.NoulAnswer, global::DeepInfra.ChoiceAnswer, global::DeepInfra.ScoreAnswer>? Type373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.TokenizeOut? Type374 { get; set; }
+        public global::DeepInfra.Usage? Type374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.UpdateLoraApiRequest? Type375 { get; set; }
+        public global::DeepInfra.TokenizeIn? Type375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.UrlCitation? Type376 { get; set; }
+        public global::DeepInfra.TokenizeOut? Type376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.UrlCitationAnnotation? Type377 { get; set; }
+        public global::DeepInfra.UpdateLoraApiRequest? Type377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.VideoGenerationIn? Type378 { get; set; }
+        public global::DeepInfra.UrlCitation? Type378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.VideoGenerationOut? Type379 { get; set; }
+        public global::DeepInfra.UrlCitationAnnotation? Type379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.WebLiveMetricsOut? Type380 { get; set; }
+        public global::DeepInfra.VideoGenerationIn? Type380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.WebSearchTool? Type381 { get; set; }
+        public global::DeepInfra.VideoGenerationOut? Type381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AllOf<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2>? Type382 { get; set; }
+        public global::DeepInfra.WebLiveMetricsOut? Type382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2? Type383 { get; set; }
+        public global::DeepInfra.WebSearchTool? Type383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AllOf<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2>? Type384 { get; set; }
+        public global::DeepInfra.AllOf<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2>? Type384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2? Type385 { get; set; }
+        public global::DeepInfra.CreateVideoGenerationV1VideosPostRequest2? Type385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequest? Type386 { get; set; }
+        public global::DeepInfra.AllOf<global::DeepInfra.VideoGenerationIn, global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2>? Type386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.AnyOf<string, object, global::System.Collections.Generic.IList<object>>? Type387 { get; set; }
+        public global::DeepInfra.CreateVideoGenerationV1OpenaiVideosPostRequest2? Type387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.Questions? Type388 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequest? Type388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsNoulQuestion? Type389 { get; set; }
+        public global::DeepInfra.AnyOf<string, object, global::System.Collections.Generic.IList<object>>? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsNoulQuestionCriteria? Type390 { get; set; }
+        public global::DeepInfra.Questions? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsChoiceQuestion? Type391 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsNoulQuestion? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsScoreQuestion? Type392 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsNoulQuestionCriteria? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, object, global::System.Collections.Generic.IList<object>>>? Type393 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsChoiceQuestion? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminator? Type394 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsScoreQuestion? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType? Type395 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AnyOf<string, object, global::System.Collections.Generic.IList<object>>>? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::DeepInfra.OpenclawListV1AgentsGetState? Type396 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminator? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.PresetConfigOut>? Type397 { get; set; }
+        public global::DeepInfra.SystemoneV1DecisionsPostRequestQuestionsDiscriminatorType? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.DeploymentOut>? Type398 { get; set; }
+        public global::DeepInfra.OpenclawListV1AgentsGetState? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.DeploymentMainStatsOut>? Type399 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.PresetConfigOut>? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.DeployArgsHistoryOut>? Type400 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.DeploymentOut>? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.ModelOut>? Type401 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.DeploymentMainStatsOut>? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.ApiToken>? Type402 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.DeployArgsHistoryOut>? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.ApiTokenScopeOut>? Type403 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.ModelOut>? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.SshKeyOut>? Type404 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.ApiToken>? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AgentInstanceOut>? Type405 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.ApiTokenScopeOut>? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.AgentBackupOut>? Type406 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.SshKeyOut>? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.SandboxOut>? Type407 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AgentInstanceOut>? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.SandboxPlanOut>? Type408 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.AgentBackupOut>? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::DeepInfra.KeyLimitOut>? Type409 { get; set; }
+        public global::System.Collections.Generic.IList<global::DeepInfra.SandboxOut>? Type409 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::DeepInfra.SandboxPlanOut>? Type410 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::DeepInfra.KeyLimitOut>? Type411 { get; set; }
 
         /// <summary>
         ///

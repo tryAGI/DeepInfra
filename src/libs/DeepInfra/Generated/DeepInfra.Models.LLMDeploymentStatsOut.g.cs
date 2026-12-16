@@ -30,18 +30,16 @@ namespace DeepInfra
         public required int OutputTokens { get; set; }
 
         /// <summary>
-        /// average millisecond time to first token
+        /// average millisecond time to first token, streaming requests only; null when the period is longer than 30 days
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("avg_ttft_ms")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required double AvgTtftMs { get; set; }
+        public double? AvgTtftMs { get; set; }
 
         /// <summary>
-        /// 95th percentile time to first token (estimated)
+        /// 95th percentile millisecond time to first token, streaming requests only, interpolated from histogram buckets; null when the period is longer than 30 days
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("avg95_ttft_ms")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required double Avg95TtftMs { get; set; }
+        public double? Avg95TtftMs { get; set; }
 
         /// <summary>
         /// average millisecond time per token
@@ -89,12 +87,6 @@ namespace DeepInfra
         /// <param name="outputTokens">
         /// number of output tokens generated
         /// </param>
-        /// <param name="avgTtftMs">
-        /// average millisecond time to first token
-        /// </param>
-        /// <param name="avg95TtftMs">
-        /// 95th percentile time to first token (estimated)
-        /// </param>
         /// <param name="avgTptMs">
         /// average millisecond time per token
         /// </param>
@@ -107,6 +99,12 @@ namespace DeepInfra
         /// <param name="errors">
         /// number of errors
         /// </param>
+        /// <param name="avgTtftMs">
+        /// average millisecond time to first token, streaming requests only; null when the period is longer than 30 days
+        /// </param>
+        /// <param name="avg95TtftMs">
+        /// 95th percentile millisecond time to first token, streaming requests only, interpolated from histogram buckets; null when the period is longer than 30 days
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -114,12 +112,12 @@ namespace DeepInfra
             int requests,
             int inputTokens,
             int outputTokens,
-            double avgTtftMs,
-            double avg95TtftMs,
             double avgTptMs,
             double avg95TptMs,
             int totalAmountCents,
-            int errors)
+            int errors,
+            double? avgTtftMs,
+            double? avg95TtftMs)
         {
             this.Requests = requests;
             this.InputTokens = inputTokens;

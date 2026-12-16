@@ -176,6 +176,19 @@ namespace DeepInfra
         public bool? TeamOwnerEmailVerified { get; set; }
 
         /// <summary>
+        /// True when an unverified email refuses this account everything but verification<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("email_verification_blocked")]
+        public bool? EmailVerificationBlocked { get; set; }
+
+        /// <summary>
+        /// Whose unverified email blocks the account: its own or its team owner's
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("email_verification_blocked_by")]
+        public global::DeepInfra.MeEmailVerificationBlockedBy? EmailVerificationBlockedBy { get; set; }
+
+        /// <summary>
         /// Default Value: true
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("is_team_upgrade_enabled")]
@@ -287,6 +300,13 @@ namespace DeepInfra
         /// <param name="teamOwnerEmailVerified">
         /// False when the team owner is a deepinfra account with an unverified email, which blocks team invites; null outside a team
         /// </param>
+        /// <param name="emailVerificationBlocked">
+        /// True when an unverified email refuses this account everything but verification<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="emailVerificationBlockedBy">
+        /// Whose unverified email blocks the account: its own or its team owner's
+        /// </param>
         /// <param name="isTeamUpgradeEnabled">
         /// Default Value: true
         /// </param>
@@ -335,6 +355,8 @@ namespace DeepInfra
             string? teamRole,
             string? teamDisplayName,
             bool? teamOwnerEmailVerified,
+            bool? emailVerificationBlocked,
+            global::DeepInfra.MeEmailVerificationBlockedBy? emailVerificationBlockedBy,
             bool? isTeamUpgradeEnabled,
             global::DeepInfra.MeVercelConnection? vercelConnection,
             bool? googleLinked,
@@ -368,6 +390,8 @@ namespace DeepInfra
             this.TeamRole = teamRole;
             this.TeamDisplayName = teamDisplayName;
             this.TeamOwnerEmailVerified = teamOwnerEmailVerified;
+            this.EmailVerificationBlocked = emailVerificationBlocked;
+            this.EmailVerificationBlockedBy = emailVerificationBlockedBy;
             this.IsTeamUpgradeEnabled = isTeamUpgradeEnabled;
             this.VercelConnection = vercelConnection;
             this.GoogleLinked = googleLinked;
