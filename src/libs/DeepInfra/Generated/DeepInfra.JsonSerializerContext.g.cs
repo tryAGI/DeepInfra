@@ -95,6 +95,10 @@ namespace DeepInfra
 
             typeof(global::DeepInfra.JsonConverters.InputMessageItemRoleNullableJsonConverter),
 
+            typeof(global::DeepInfra.JsonConverters.MeEmailVerificationBlockedByJsonConverter),
+
+            typeof(global::DeepInfra.JsonConverters.MeEmailVerificationBlockedByNullableJsonConverter),
+
             typeof(global::DeepInfra.JsonConverters.ModelDocBlockKeyJsonConverter),
 
             typeof(global::DeepInfra.JsonConverters.ModelDocBlockKeyNullableJsonConverter),
@@ -481,6 +485,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeployRollout))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeployStatusOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeployType), TypeInfoPropertyName = "DeployType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeploymentLogPodsOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeploymentLogQueryOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>))]
@@ -552,6 +557,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeepinfraDeepapiSystemoneWireModelMetadata))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.LogQueryOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Me))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeEmailVerificationBlockedBy), TypeInfoPropertyName = "MeEmailVerificationBlockedBy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeVercelConnection))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MediaIoKwargs))]

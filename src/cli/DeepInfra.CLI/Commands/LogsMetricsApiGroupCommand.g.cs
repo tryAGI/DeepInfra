@@ -11,6 +11,7 @@ internal static partial class LogsMetricsApiGroupCommand
     public static Command Create()
     {
         var command = new Command(@"logs-metrics", @"Logs & Metrics endpoint commands.");
+                         command.Subcommands.Add(LogsMetricsDeploymentLogsPodsCommandApiCommand.Create());
                          command.Subcommands.Add(LogsMetricsDeploymentLogsQueryCommandApiCommand.Create());
                          command.Subcommands.Add(LogsMetricsGetLiveMetricsCommandApiCommand.Create());
                          command.Subcommands.Add(LogsMetricsGetRequestCostsCommandApiCommand.Create());

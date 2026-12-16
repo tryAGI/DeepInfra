@@ -50,6 +50,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.GpuTypesOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.DeployGPUs>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Me))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeEmailVerificationBlockedBy), TypeInfoPropertyName = "MeEmailVerificationBlockedBy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeVercelConnection))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.RateLimitOut))]
@@ -61,6 +62,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.RateLimitRequestState?), TypeInfoPropertyName = "NullableRateLimitRequestState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.DeployGPUs?), TypeInfoPropertyName = "NullableDeployGPUs2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.MeEmailVerificationBlockedBy?), TypeInfoPropertyName = "NullableMeEmailVerificationBlockedBy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ScopedCredit>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ValidationError>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnyOf<string, int?>>))]
@@ -156,6 +158,10 @@ namespace DeepInfra
 
                     || typeToConvert == typeof(global::DeepInfra.DeployGPUs?)
 
+                    || typeToConvert == typeof(global::DeepInfra.MeEmailVerificationBlockedBy)
+
+                    || typeToConvert == typeof(global::DeepInfra.MeEmailVerificationBlockedBy?)
+
                     || typeToConvert == typeof(global::DeepInfra.RateLimitRequestState)
 
                     || typeToConvert == typeof(global::DeepInfra.RateLimitRequestState?);
@@ -183,6 +189,16 @@ namespace DeepInfra
                 if (typeToConvert == typeof(global::DeepInfra.DeployGPUs?))
                 {
                     return new global::DeepInfra.JsonConverters.DeployGPUsNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.MeEmailVerificationBlockedBy))
+                {
+                    return new global::DeepInfra.JsonConverters.MeEmailVerificationBlockedByJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.MeEmailVerificationBlockedBy?))
+                {
+                    return new global::DeepInfra.JsonConverters.MeEmailVerificationBlockedByNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::DeepInfra.RateLimitRequestState))
