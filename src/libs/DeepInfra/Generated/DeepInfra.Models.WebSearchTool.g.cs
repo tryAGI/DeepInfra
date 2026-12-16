@@ -35,7 +35,7 @@ namespace DeepInfra
         public global::System.Collections.Generic.IList<string>? ExcludeDomains { get; set; }
 
         /// <summary>
-        /// Steering text for how retrieved results are framed when injected into the model's context.
+        /// Instructions to the model on how to use the search results, e.g. citation style or which sources to prefer. Added to the prompt of every model pass.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("search_prompt")]
         public string? SearchPrompt { get; set; }
@@ -72,7 +72,7 @@ namespace DeepInfra
         /// Results from these domains are dropped. Entries are bare domains with an optional path prefix; a bare domain covers its subdomains. Wildcards are not supported. Mutually exclusive with include_domains.
         /// </param>
         /// <param name="searchPrompt">
-        /// Steering text for how retrieved results are framed when injected into the model's context.
+        /// Instructions to the model on how to use the search results, e.g. citation style or which sources to prefer. Added to the prompt of every model pass.
         /// </param>
         /// <param name="engine">
         /// Search engine serving this request's searches. Omit for the platform default. Engines, tiers and per-search prices: https://deepinfra.com/pricing

@@ -35,6 +35,12 @@ namespace DeepInfra
         public double? SpendingCurrent { get; set; }
 
         /// <summary>
+        /// unix timestamp of when the token was minted; null for tokens minted before it was recorded
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("issued_at")]
+        public int? IssuedAt { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -55,6 +61,9 @@ namespace DeepInfra
         /// <param name="spendingCurrent">
         /// how much of the spending limit (if any) is used, in USD
         /// </param>
+        /// <param name="issuedAt">
+        /// unix timestamp of when the token was minted; null for tokens minted before it was recorded
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -62,12 +71,14 @@ namespace DeepInfra
             global::System.DateTimeOffset expiresAt,
             global::System.Collections.Generic.IList<string>? models,
             double? spendingLimit,
-            double? spendingCurrent)
+            double? spendingCurrent,
+            int? issuedAt)
         {
             this.ExpiresAt = expiresAt;
             this.Models = models;
             this.SpendingLimit = spendingLimit;
             this.SpendingCurrent = spendingCurrent;
+            this.IssuedAt = issuedAt;
         }
 
         /// <summary>
