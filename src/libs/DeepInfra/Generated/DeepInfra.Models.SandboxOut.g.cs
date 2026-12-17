@@ -64,6 +64,13 @@ namespace DeepInfra
         public string? FailReason { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("network")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::DeepInfra.SandboxNetworkOut Network { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -79,6 +86,7 @@ namespace DeepInfra
         /// <param name="tags"></param>
         /// <param name="createdAt"></param>
         /// <param name="provider"></param>
+        /// <param name="network"></param>
         /// <param name="failReason"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -91,6 +99,7 @@ namespace DeepInfra
             global::System.Collections.Generic.Dictionary<string, string> tags,
             int createdAt,
             string provider,
+            global::DeepInfra.SandboxNetworkOut network,
             string? failReason)
         {
             this.SandboxId = sandboxId ?? throw new global::System.ArgumentNullException(nameof(sandboxId));
@@ -101,6 +110,7 @@ namespace DeepInfra
             this.CreatedAt = createdAt;
             this.Provider = provider ?? throw new global::System.ArgumentNullException(nameof(provider));
             this.FailReason = failReason;
+            this.Network = network ?? throw new global::System.ArgumentNullException(nameof(network));
         }
 
         /// <summary>
