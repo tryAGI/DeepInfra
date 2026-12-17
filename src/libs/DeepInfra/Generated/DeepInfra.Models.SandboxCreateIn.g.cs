@@ -33,6 +33,12 @@ namespace DeepInfra
         public string? Image { get; set; }
 
         /// <summary>
+        /// The sandbox's network rule. It holds for the life of the sandbox.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("network")]
+        public global::DeepInfra.SandboxNetworkIn? Network { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -51,6 +57,9 @@ namespace DeepInfra
         /// <param name="image">
         /// Public container image to boot from instead of the default one, as [registry/]repository[:tag][@sha256:digest]; registries: docker.io, gcr.io, ghcr.io, mcr.microsoft.com, nvcr.io, public.ecr.aws, quay.io. It is pinned at create to the digest of its linux/amd64 manifest, which must be at most 4 GiB compressed, 20 GB unpacked and 127 layers, and must provide /bin/sh (busybox is enough). Commands run as root; its ENTRYPOINT and CMD are not run.
         /// </param>
+        /// <param name="network">
+        /// The sandbox's network rule. It holds for the life of the sandbox.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -58,12 +67,14 @@ namespace DeepInfra
             string? plan,
             global::System.Collections.Generic.Dictionary<string, string>? tags,
             int? timeoutSeconds,
-            string? image)
+            string? image,
+            global::DeepInfra.SandboxNetworkIn? network)
         {
             this.Plan = plan;
             this.Tags = tags;
             this.TimeoutSeconds = timeoutSeconds;
             this.Image = image;
+            this.Network = network;
         }
 
         /// <summary>
