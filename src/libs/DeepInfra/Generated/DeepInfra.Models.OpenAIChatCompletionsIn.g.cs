@@ -131,11 +131,11 @@ namespace DeepInfra
         public global::System.Collections.Generic.IList<global::DeepInfra.FunctionTool>? Tools { get; set; }
 
         /// <summary>
-        /// Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. none is the default when no functions are present. auto is the default if functions are present.
+        /// Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. allowed_tools limits the callable tools to a subset of tools, with mode auto or required. none is the default when no functions are present. auto is the default if functions are present.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tool_choice")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>))]
-        public global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>? ToolChoice { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::DeepInfra.JsonConverters.AnyOfJsonConverter<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool, global::DeepInfra.AllowedToolsChoice>))]
+        public global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool, global::DeepInfra.AllowedToolsChoice>? ToolChoice { get; set; }
 
         /// <summary>
         /// The format of the response. Currently, only json is supported.
@@ -186,6 +186,12 @@ namespace DeepInfra
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reasoning")]
         public global::DeepInfra.ChatReasoningSettings? Reasoning { get; set; }
+
+        /// <summary>
+        /// Moonshot/DeepSeek/GLM-style thinking switch: {"type": "enabled"|"disabled", "budget_tokens": N}. disabled is the same as reasoning_effort=none.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("thinking")]
+        public object? Thinking { get; set; }
 
         /// <summary>
         /// A key to identify prompt cache for reuse across requests. If provided, the prompt will be cached and can be reused in subsequent requests with the same key.
@@ -304,7 +310,7 @@ namespace DeepInfra
         /// A list of tools the model may call. Currently, only functions are supported as a tool.
         /// </param>
         /// <param name="toolChoice">
-        /// Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. none is the default when no functions are present. auto is the default if functions are present.
+        /// Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. allowed_tools limits the callable tools to a subset of tools, with mode auto or required. none is the default when no functions are present. auto is the default if functions are present.
         /// </param>
         /// <param name="responseFormat">
         /// The format of the response. Currently, only json is supported.
@@ -330,6 +336,9 @@ namespace DeepInfra
         /// </param>
         /// <param name="reasoning">
         /// Reasoning configuration.
+        /// </param>
+        /// <param name="thinking">
+        /// Moonshot/DeepSeek/GLM-style thinking switch: {"type": "enabled"|"disabled", "budget_tokens": N}. disabled is the same as reasoning_effort=none.
         /// </param>
         /// <param name="promptCacheKey">
         /// A key to identify prompt cache for reuse across requests. If provided, the prompt will be cached and can be reused in subsequent requests with the same key.
@@ -374,7 +383,7 @@ namespace DeepInfra
             double? presencePenalty,
             double? frequencyPenalty,
             global::System.Collections.Generic.IList<global::DeepInfra.FunctionTool>? tools,
-            global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>? toolChoice,
+            global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool, global::DeepInfra.AllowedToolsChoice>? toolChoice,
             global::DeepInfra.AnyOf<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>? responseFormat,
             double? repetitionPenalty,
             string? user,
@@ -383,6 +392,7 @@ namespace DeepInfra
             global::DeepInfra.StreamOptions? streamOptions,
             global::DeepInfra.OpenAIChatCompletionsInReasoningEffort? reasoningEffort,
             global::DeepInfra.ChatReasoningSettings? reasoning,
+            object? thinking,
             string? promptCacheKey,
             global::DeepInfra.PromptCacheOptions? promptCacheOptions,
             string? cacheSalt,
@@ -418,6 +428,7 @@ namespace DeepInfra
             this.StreamOptions = streamOptions;
             this.ReasoningEffort = reasoningEffort;
             this.Reasoning = reasoning;
+            this.Thinking = thinking;
             this.PromptCacheKey = promptCacheKey;
             this.PromptCacheOptions = promptCacheOptions;
             this.CacheSalt = cacheSalt;

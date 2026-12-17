@@ -11,7 +11,7 @@ namespace DeepInfra
     public sealed partial class ScopedJWTIn
     {
         /// <summary>
-        /// Deprecated: omit it, and the token is signed by the API key making the call
+        /// Deprecated: omit it, and the token is signed by the API key making the call; naming a different key is refused
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("api_key_name")]
         [global::System.Obsolete("This property marked as deprecated.")]

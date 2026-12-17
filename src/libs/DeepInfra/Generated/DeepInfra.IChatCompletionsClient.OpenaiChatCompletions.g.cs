@@ -123,7 +123,7 @@ namespace DeepInfra
         /// A list of tools the model may call. Currently, only functions are supported as a tool.
         /// </param>
         /// <param name="toolChoice">
-        /// Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. none is the default when no functions are present. auto is the default if functions are present.
+        /// Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. allowed_tools limits the callable tools to a subset of tools, with mode auto or required. none is the default when no functions are present. auto is the default if functions are present.
         /// </param>
         /// <param name="responseFormat">
         /// The format of the response. Currently, only json is supported.
@@ -149,6 +149,9 @@ namespace DeepInfra
         /// </param>
         /// <param name="reasoning">
         /// Reasoning configuration.
+        /// </param>
+        /// <param name="thinking">
+        /// Moonshot/DeepSeek/GLM-style thinking switch: {"type": "enabled"|"disabled", "budget_tokens": N}. disabled is the same as reasoning_effort=none.
         /// </param>
         /// <param name="promptCacheKey">
         /// A key to identify prompt cache for reuse across requests. If provided, the prompt will be cached and can be reused in subsequent requests with the same key.
@@ -197,7 +200,7 @@ namespace DeepInfra
             double? presencePenalty = default,
             double? frequencyPenalty = default,
             global::System.Collections.Generic.IList<global::DeepInfra.FunctionTool>? tools = default,
-            global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>? toolChoice = default,
+            global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool, global::DeepInfra.AllowedToolsChoice>? toolChoice = default,
             global::DeepInfra.AnyOf<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>? responseFormat = default,
             double? repetitionPenalty = default,
             string? user = default,
@@ -206,6 +209,7 @@ namespace DeepInfra
             global::DeepInfra.StreamOptions? streamOptions = default,
             global::DeepInfra.OpenAIChatCompletionsInReasoningEffort? reasoningEffort = default,
             global::DeepInfra.ChatReasoningSettings? reasoning = default,
+            object? thinking = default,
             string? promptCacheKey = default,
             global::DeepInfra.PromptCacheOptions? promptCacheOptions = default,
             string? cacheSalt = default,

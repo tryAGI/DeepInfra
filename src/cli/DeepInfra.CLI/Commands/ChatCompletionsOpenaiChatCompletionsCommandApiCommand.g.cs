@@ -137,10 +137,10 @@ The total length of input tokens and generated tokens is limited by the model's 
         Description = @"A list of tools the model may call. Currently, only functions are supported as a tool.",
     };
 
-    private static Option<global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool>?> ToolChoice { get; } = new(
+    private static Option<global::DeepInfra.AnyOf<global::DeepInfra.OpenAIChatCompletionsInToolChoice?, global::DeepInfra.FunctionTool, global::DeepInfra.AllowedToolsChoice>?> ToolChoice { get; } = new(
         name: @"--tool-choice")
     {
-        Description = @"Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. none is the default when no functions are present. auto is the default if functions are present.",
+        Description = @"Controls which (if any) function is called by the model. none means the model will not call a function and instead generates a message. auto means the model can pick between generating a message or calling a function. required means the model must call a function. defined tool means the model must call that specific tool. allowed_tools limits the callable tools to a subset of tools, with mode auto or required. none is the default when no functions are present. auto is the default if functions are present.",
     };
 
     private static Option<global::DeepInfra.AnyOf<global::DeepInfra.TextResponseFormat, global::DeepInfra.JsonObjectResponseFormat, global::DeepInfra.JsonSchemaResponseFormat, global::DeepInfra.RegexResponseFormat>?> ResponseFormat { get; } = new(
@@ -181,6 +181,12 @@ The total length of input tokens and generated tokens is limited by the model's 
         name: @"--reasoning")
     {
         Description = @"Reasoning configuration.",
+    };
+
+    private static Option<object?> Thinking { get; } = new(
+        name: @"--thinking")
+    {
+        Description = @"Moonshot/DeepSeek/GLM-style thinking switch: {""type"": ""enabled""|""disabled"", ""budget_tokens"": N}. disabled is the same as reasoning_effort=none.",
     };
 
     private static Option<string?> PromptCacheKey { get; } = new(
@@ -293,6 +299,7 @@ The total length of input tokens and generated tokens is limited by the model's 
                         command.Options.Add(Logprobs);
                         command.Options.Add(ReasoningEffort);
                         command.Options.Add(Reasoning);
+                        command.Options.Add(Thinking);
                         command.Options.Add(PromptCacheKey);
                         command.Options.Add(PromptCacheOptions);
                         command.Options.Add(CacheSalt);
@@ -356,6 +363,7 @@ The total length of input tokens and generated tokens is limited by the model's 
                         var logprobs = CliRuntime.WasSpecified(parseResult, Logprobs) ? parseResult.GetValue(Logprobs) : (__requestBase is { } __LogprobsBaseValue ? __LogprobsBaseValue.Logprobs : default);
                         var reasoningEffort = CliRuntime.WasSpecified(parseResult, ReasoningEffort) ? parseResult.GetValue(ReasoningEffort) : (__requestBase is { } __ReasoningEffortBaseValue ? __ReasoningEffortBaseValue.ReasoningEffort : default);
                         var reasoning = CliRuntime.WasSpecified(parseResult, Reasoning) ? parseResult.GetValue(Reasoning) : (__requestBase is { } __ReasoningBaseValue ? __ReasoningBaseValue.Reasoning : default);
+                        var thinking = CliRuntime.WasSpecified(parseResult, Thinking) ? parseResult.GetValue(Thinking) : (__requestBase is { } __ThinkingBaseValue ? __ThinkingBaseValue.Thinking : default);
                         var promptCacheKey = CliRuntime.WasSpecified(parseResult, PromptCacheKey) ? parseResult.GetValue(PromptCacheKey) : (__requestBase is { } __PromptCacheKeyBaseValue ? __PromptCacheKeyBaseValue.PromptCacheKey : default);
                         var promptCacheOptions = CliRuntime.WasSpecified(parseResult, PromptCacheOptions) ? parseResult.GetValue(PromptCacheOptions) : (__requestBase is { } __PromptCacheOptionsBaseValue ? __PromptCacheOptionsBaseValue.PromptCacheOptions : default);
                         var cacheSalt = CliRuntime.WasSpecified(parseResult, CacheSalt) ? parseResult.GetValue(CacheSalt) : (__requestBase is { } __CacheSaltBaseValue ? __CacheSaltBaseValue.CacheSalt : default);
@@ -410,6 +418,7 @@ The total length of input tokens and generated tokens is limited by the model's 
                                     logprobs: logprobs,
                                     reasoningEffort: reasoningEffort,
                                     reasoning: reasoning,
+                                    thinking: thinking,
                                     promptCacheKey: promptCacheKey,
                                     promptCacheOptions: promptCacheOptions,
                                     cacheSalt: cacheSalt,
