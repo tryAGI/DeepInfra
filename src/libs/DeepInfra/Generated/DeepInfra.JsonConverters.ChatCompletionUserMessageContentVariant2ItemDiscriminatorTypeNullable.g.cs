@@ -3,10 +3,10 @@
 namespace DeepInfra.JsonConverters
 {
     /// <inheritdoc />
-    public sealed class InceptionMemberCheckStatusNullableJsonConverter : global::System.Text.Json.Serialization.JsonConverter<global::DeepInfra.InceptionMemberCheckStatus?>
+    public sealed class ChatCompletionUserMessageContentVariant2ItemDiscriminatorTypeNullableJsonConverter : global::System.Text.Json.Serialization.JsonConverter<global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorType?>
     {
         /// <inheritdoc />
-        public override global::DeepInfra.InceptionMemberCheckStatus? Read(
+        public override global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorType? Read(
             ref global::System.Text.Json.Utf8JsonReader reader,
             global::System.Type typeToConvert,
             global::System.Text.Json.JsonSerializerOptions options)
@@ -18,7 +18,7 @@ namespace DeepInfra.JsonConverters
                     var stringValue = reader.GetString();
                     if (stringValue != null)
                     {
-                        return global::DeepInfra.InceptionMemberCheckStatusExtensions.ToEnum(stringValue);
+                        return global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorTypeExtensions.ToEnum(stringValue);
                     }
 
                     break;
@@ -26,11 +26,11 @@ namespace DeepInfra.JsonConverters
                 case global::System.Text.Json.JsonTokenType.Number:
                 {
                     var numValue = reader.GetInt32();
-                    return (global::DeepInfra.InceptionMemberCheckStatus)numValue;
+                    return (global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorType)numValue;
                 }
                 case global::System.Text.Json.JsonTokenType.Null:
                 {
-                    return default(global::DeepInfra.InceptionMemberCheckStatus?);
+                    return default(global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorType?);
                 }
                 default:
                     throw new global::System.ArgumentOutOfRangeException(nameof(reader));
@@ -42,7 +42,7 @@ namespace DeepInfra.JsonConverters
         /// <inheritdoc />
         public override void Write(
             global::System.Text.Json.Utf8JsonWriter writer,
-            global::DeepInfra.InceptionMemberCheckStatus? value,
+            global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorType? value,
             global::System.Text.Json.JsonSerializerOptions options)
         {
             writer = writer ?? throw new global::System.ArgumentNullException(nameof(writer));
@@ -53,7 +53,7 @@ namespace DeepInfra.JsonConverters
             }
             else
             {
-                writer.WriteStringValue(global::DeepInfra.InceptionMemberCheckStatusExtensions.ToValueString(value.Value));
+                writer.WriteStringValue(global::DeepInfra.ChatCompletionUserMessageContentVariant2ItemDiscriminatorTypeExtensions.ToValueString(value.Value));
             }
         }
     }

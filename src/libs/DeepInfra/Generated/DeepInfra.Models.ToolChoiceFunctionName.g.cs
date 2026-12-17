@@ -6,14 +6,14 @@ namespace DeepInfra
     /// <summary>
     ///
     /// </summary>
-    public sealed partial class BillingPortalOut
+    public sealed partial class ToolChoiceFunctionName
     {
         /// <summary>
         ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("url")]
+        [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Url { get; set; }
+        public required string Name { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -22,22 +22,22 @@ namespace DeepInfra
         public global::System.Collections.Generic.IDictionary<string, object> AdditionalProperties { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
 
         /// <summary>
-        /// Initializes a new instance of the <see cref="BillingPortalOut" /> class.
+        /// Initializes a new instance of the <see cref="ToolChoiceFunctionName" /> class.
         /// </summary>
-        /// <param name="url"></param>
+        /// <param name="name"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
-        public BillingPortalOut(
-            string url)
+        public ToolChoiceFunctionName(
+            string name)
         {
-            this.Url = url ?? throw new global::System.ArgumentNullException(nameof(url));
+            this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
         }
 
         /// <summary>
-        /// Initializes a new instance of the <see cref="BillingPortalOut" /> class.
+        /// Initializes a new instance of the <see cref="ToolChoiceFunctionName" /> class.
         /// </summary>
-        public BillingPortalOut()
+        public ToolChoiceFunctionName()
         {
         }
 

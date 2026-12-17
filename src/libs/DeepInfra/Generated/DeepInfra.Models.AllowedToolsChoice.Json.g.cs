@@ -2,7 +2,7 @@
 
 namespace DeepInfra
 {
-    public sealed partial class TaxIdOut
+    public sealed partial class AllowedToolsChoice
     {
         /// <summary>
         /// Serializes the current instance to a JSON string using the provided JsonSerializerContext.
@@ -47,20 +47,20 @@ namespace DeepInfra
         /// <summary>
         /// Deserializes a JSON string using the provided JsonSerializerContext.
         /// </summary>
-        public static global::DeepInfra.TaxIdOut? FromJson(
+        public static global::DeepInfra.AllowedToolsChoice? FromJson(
             string json,
             global::System.Text.Json.Serialization.JsonSerializerContext jsonSerializerContext)
         {
             return global::System.Text.Json.JsonSerializer.Deserialize(
                 json,
-                typeof(global::DeepInfra.TaxIdOut),
-                jsonSerializerContext) as global::DeepInfra.TaxIdOut;
+                typeof(global::DeepInfra.AllowedToolsChoice),
+                jsonSerializerContext) as global::DeepInfra.AllowedToolsChoice;
         }
 
         /// <summary>
         /// Deserializes a JSON string using the generated default JsonSerializerContext.
         /// </summary>
-        public static global::DeepInfra.TaxIdOut? FromJson(
+        public static global::DeepInfra.AllowedToolsChoice? FromJson(
             string json)
         {
             return FromJson(
@@ -75,7 +75,7 @@ namespace DeepInfra
         [global::System.Diagnostics.CodeAnalysis.RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
         [global::System.Diagnostics.CodeAnalysis.RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 #endif
-        public static global::DeepInfra.TaxIdOut? FromJson(
+        public static global::DeepInfra.AllowedToolsChoice? FromJson(
             string json,
             global::System.Text.Json.JsonSerializerOptions? jsonSerializerOptions = null)
         {
@@ -86,7 +86,7 @@ namespace DeepInfra
                     global::DeepInfra.SourceGenerationContext.Default);
             }
 
-            return global::System.Text.Json.JsonSerializer.Deserialize<global::DeepInfra.TaxIdOut>(
+            return global::System.Text.Json.JsonSerializer.Deserialize<global::DeepInfra.AllowedToolsChoice>(
                 json,
                 jsonSerializerOptions);
         }
@@ -94,20 +94,20 @@ namespace DeepInfra
         /// <summary>
         /// Deserializes a JSON stream using the provided JsonSerializerContext.
         /// </summary>
-        public static async global::System.Threading.Tasks.ValueTask<global::DeepInfra.TaxIdOut?> FromJsonStreamAsync(
+        public static async global::System.Threading.Tasks.ValueTask<global::DeepInfra.AllowedToolsChoice?> FromJsonStreamAsync(
             global::System.IO.Stream jsonStream,
             global::System.Text.Json.Serialization.JsonSerializerContext jsonSerializerContext)
         {
             return (await global::System.Text.Json.JsonSerializer.DeserializeAsync(
                 jsonStream,
-                typeof(global::DeepInfra.TaxIdOut),
-                jsonSerializerContext).ConfigureAwait(false)) as global::DeepInfra.TaxIdOut;
+                typeof(global::DeepInfra.AllowedToolsChoice),
+                jsonSerializerContext).ConfigureAwait(false)) as global::DeepInfra.AllowedToolsChoice;
         }
 
         /// <summary>
         /// Deserializes a JSON stream using the generated default JsonSerializerContext.
         /// </summary>
-        public static global::System.Threading.Tasks.ValueTask<global::DeepInfra.TaxIdOut?> FromJsonStreamAsync(
+        public static global::System.Threading.Tasks.ValueTask<global::DeepInfra.AllowedToolsChoice?> FromJsonStreamAsync(
             global::System.IO.Stream jsonStream)
         {
             return FromJsonStreamAsync(
@@ -122,7 +122,7 @@ namespace DeepInfra
         [global::System.Diagnostics.CodeAnalysis.RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
         [global::System.Diagnostics.CodeAnalysis.RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 #endif
-        public static global::System.Threading.Tasks.ValueTask<global::DeepInfra.TaxIdOut?> FromJsonStreamAsync(
+        public static global::System.Threading.Tasks.ValueTask<global::DeepInfra.AllowedToolsChoice?> FromJsonStreamAsync(
             global::System.IO.Stream jsonStream,
             global::System.Text.Json.JsonSerializerOptions? jsonSerializerOptions = null)
         {
@@ -133,7 +133,7 @@ namespace DeepInfra
                     global::DeepInfra.SourceGenerationContext.Default);
             }
 
-            return global::System.Text.Json.JsonSerializer.DeserializeAsync<global::DeepInfra.TaxIdOut?>(
+            return global::System.Text.Json.JsonSerializer.DeserializeAsync<global::DeepInfra.AllowedToolsChoice?>(
                 jsonStream,
                 jsonSerializerOptions);
         }
