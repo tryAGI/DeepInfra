@@ -14,7 +14,6 @@ internal static partial class LogsMetricsApiGroupCommand
                          command.Subcommands.Add(LogsMetricsDeploymentLogsPodsCommandApiCommand.Create());
                          command.Subcommands.Add(LogsMetricsDeploymentLogsQueryCommandApiCommand.Create());
                          command.Subcommands.Add(LogsMetricsGetLiveMetricsCommandApiCommand.Create());
-                         command.Subcommands.Add(LogsMetricsGetRequestCostsCommandApiCommand.Create());
                          command.Subcommands.Add(LogsMetricsLogsQueryCommandApiCommand.Create());
         CustomizeCommand(ref command);
         return command;

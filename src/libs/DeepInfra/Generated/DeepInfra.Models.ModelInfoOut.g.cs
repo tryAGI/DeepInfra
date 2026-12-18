@@ -16,6 +16,12 @@ namespace DeepInfra
         public required string ModelName { get; set; }
 
         /// <summary>
+        /// Base model sharing the LLM adapter's concurrency limit.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("lora_base_model_name")]
+        public string? LoraBaseModelName { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
@@ -264,6 +270,9 @@ namespace DeepInfra
         /// <param name="outDocs"></param>
         /// <param name="pricing"></param>
         /// <param name="schemas"></param>
+        /// <param name="loraBaseModelName">
+        /// Base model sharing the LLM adapter's concurrency limit.
+        /// </param>
         /// <param name="description"></param>
         /// <param name="mfDescription"></param>
         /// <param name="owner">
@@ -315,6 +324,7 @@ namespace DeepInfra
             string outDocs,
             global::DeepInfra.AnyOf<global::DeepInfra.ModelPricingTime, global::DeepInfra.ModelPricingUptime, global::DeepInfra.ModelPricingTokens, global::DeepInfra.ModelPricingInputLength, global::DeepInfra.ModelPricingInputTokens, global::DeepInfra.ModelPricingInputCharacterLength, global::DeepInfra.ModelPricingImageUnits, global::DeepInfra.ModelPricingOutputLength, global::DeepInfra.ModelPricingFrameUnits> pricing,
             global::System.Collections.Generic.IList<global::DeepInfra.SchemaVariant> schemas,
+            string? loraBaseModelName,
             string? description,
             string? mfDescription,
             bool? owner,
@@ -339,6 +349,7 @@ namespace DeepInfra
             bool zdr = default!)
         {
             this.ModelName = modelName ?? throw new global::System.ArgumentNullException(nameof(modelName));
+            this.LoraBaseModelName = loraBaseModelName;
             this.Type = type ?? throw new global::System.ArgumentNullException(nameof(type));
             this.Tags = tags ?? throw new global::System.ArgumentNullException(nameof(tags));
             this.ReportedType = reportedType ?? throw new global::System.ArgumentNullException(nameof(reportedType));

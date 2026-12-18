@@ -16,6 +16,13 @@ namespace DeepInfra
         public required string SandboxId { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("network")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::DeepInfra.SandboxNetworkOut Network { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -25,13 +32,16 @@ namespace DeepInfra
         /// Initializes a new instance of the <see cref="SandboxCreateOut" /> class.
         /// </summary>
         /// <param name="sandboxId"></param>
+        /// <param name="network"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public SandboxCreateOut(
-            string sandboxId)
+            string sandboxId,
+            global::DeepInfra.SandboxNetworkOut network)
         {
             this.SandboxId = sandboxId ?? throw new global::System.ArgumentNullException(nameof(sandboxId));
+            this.Network = network ?? throw new global::System.ArgumentNullException(nameof(network));
         }
 
         /// <summary>
