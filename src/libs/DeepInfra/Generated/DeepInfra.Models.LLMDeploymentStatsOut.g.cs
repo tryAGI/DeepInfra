@@ -30,13 +30,13 @@ namespace DeepInfra
         public required int OutputTokens { get; set; }
 
         /// <summary>
-        /// average millisecond time to first token, streaming requests only; null when the period is longer than 30 days
+        /// Average time to first token in milliseconds for streaming requests. Shared public models aggregate the caller's traffic across revisions. LLM adapters use their own deployment. Null for periods longer than 30 days.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("avg_ttft_ms")]
         public double? AvgTtftMs { get; set; }
 
         /// <summary>
-        /// 95th percentile millisecond time to first token, streaming requests only, interpolated from histogram buckets; null when the period is longer than 30 days
+        /// 95th percentile time to first token in milliseconds, interpolated from histogram buckets for the same streaming requests as avg_ttft_ms. Null for periods longer than 30 days.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("avg95_ttft_ms")]
         public double? Avg95TtftMs { get; set; }
@@ -100,10 +100,10 @@ namespace DeepInfra
         /// number of errors
         /// </param>
         /// <param name="avgTtftMs">
-        /// average millisecond time to first token, streaming requests only; null when the period is longer than 30 days
+        /// Average time to first token in milliseconds for streaming requests. Shared public models aggregate the caller's traffic across revisions. LLM adapters use their own deployment. Null for periods longer than 30 days.
         /// </param>
         /// <param name="avg95TtftMs">
-        /// 95th percentile millisecond time to first token, streaming requests only, interpolated from histogram buckets; null when the period is longer than 30 days
+        /// 95th percentile time to first token in milliseconds, interpolated from histogram buckets for the same streaming requests as avg_ttft_ms. Null for periods longer than 30 days.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
