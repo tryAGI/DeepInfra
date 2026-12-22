@@ -28,16 +28,12 @@ namespace DeepInfra
         partial void PrepareDeploymentLogsPodsArguments(
             global::System.Net.Http.HttpClient httpClient,
             ref string deployId,
-            ref string? from,
-            ref string? to,
             ref string? xiApiKey,
             ref string? xApiKey);
         partial void PrepareDeploymentLogsPodsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string deployId,
-            string? from,
-            string? to,
             string? xiApiKey,
             string? xApiKey);
         partial void ProcessDeploymentLogsPodsResponse(
@@ -51,18 +47,10 @@ namespace DeepInfra
 
         /// <summary>
         /// Deployment Logs Pods<br/>
-        /// List the pods with log streams for a deployment in the period.<br/>
-        /// * `from` defaults to the deployment's creation, `to` to now; a later `to` counts as now.<br/>
-        /// * Logs are kept for about 7 days; pods that logged only before that are not listed.
+        /// List the pods a deployment's logs cover, the only ones `/v1/deployment_logs/query` reads: those running now (`live`), and those that logged in about the last 24 hours. The 24 hours are approximate: a pod that stopped some hours earlier can still be listed.
         /// </summary>
         /// <param name="deployId">
         /// the deploy id to list the pods of
-        /// </param>
-        /// <param name="from">
-        /// start of period, in fractional seconds since unix epoch (default: the deployment's creation)
-        /// </param>
-        /// <param name="to">
-        /// end of period, in fractional seconds since unix epoch (default: now)
         /// </param>
         /// <param name="xiApiKey"></param>
         /// <param name="xApiKey"></param>
@@ -71,8 +59,6 @@ namespace DeepInfra
         /// <exception cref="global::DeepInfra.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::DeepInfra.DeploymentLogPodsOut> DeploymentLogsPodsAsync(
             string deployId,
-            string? from = default,
-            string? to = default,
             string? xiApiKey = default,
             string? xApiKey = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
@@ -80,8 +66,6 @@ namespace DeepInfra
         {
             var __response = await DeploymentLogsPodsAsResponseAsync(
                 deployId: deployId,
-                from: from,
-                to: to,
                 xiApiKey: xiApiKey,
                 xApiKey: xApiKey,
                 requestOptions: requestOptions,
@@ -92,18 +76,10 @@ namespace DeepInfra
         }
         /// <summary>
         /// Deployment Logs Pods<br/>
-        /// List the pods with log streams for a deployment in the period.<br/>
-        /// * `from` defaults to the deployment's creation, `to` to now; a later `to` counts as now.<br/>
-        /// * Logs are kept for about 7 days; pods that logged only before that are not listed.
+        /// List the pods a deployment's logs cover, the only ones `/v1/deployment_logs/query` reads: those running now (`live`), and those that logged in about the last 24 hours. The 24 hours are approximate: a pod that stopped some hours earlier can still be listed.
         /// </summary>
         /// <param name="deployId">
         /// the deploy id to list the pods of
-        /// </param>
-        /// <param name="from">
-        /// start of period, in fractional seconds since unix epoch (default: the deployment's creation)
-        /// </param>
-        /// <param name="to">
-        /// end of period, in fractional seconds since unix epoch (default: now)
         /// </param>
         /// <param name="xiApiKey"></param>
         /// <param name="xApiKey"></param>
@@ -112,8 +88,6 @@ namespace DeepInfra
         /// <exception cref="global::DeepInfra.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::DeepInfra.AutoSDKHttpResponse<global::DeepInfra.DeploymentLogPodsOut>> DeploymentLogsPodsAsResponseAsync(
             string deployId,
-            string? from = default,
-            string? to = default,
             string? xiApiKey = default,
             string? xApiKey = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
@@ -124,8 +98,6 @@ namespace DeepInfra
             PrepareDeploymentLogsPodsArguments(
                 httpClient: HttpClient,
                 deployId: ref deployId,
-                from: ref from,
-                to: ref to,
                 xiApiKey: ref xiApiKey,
                 xApiKey: ref xApiKey);
 
@@ -157,8 +129,6 @@ namespace DeepInfra
                                 baseUri: HttpClient.BaseAddress);
                             __pathBuilder
                                 .AddRequiredParameter("deploy_id", deployId)
-                                .AddOptionalParameter("from", from)
-                                .AddOptionalParameter("to", to)
                                 ;
                             var __path = __pathBuilder.ToString();
                 __path = global::DeepInfra.AutoSDKRequestOptionsSupport.AppendQueryParameters(
@@ -211,8 +181,6 @@ namespace DeepInfra
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
                     deployId: deployId,
-                    from: from,
-                    to: to,
                     xiApiKey: xiApiKey,
                     xApiKey: xApiKey);
 
@@ -393,43 +361,6 @@ namespace DeepInfra
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // Bad Request
-                            if ((int)__response.StatusCode == 400)
-                            {
-                                string? __content_400 = null;
-                                global::System.Exception? __exception_400 = null;
-                                global::DeepInfra.DeepError? __value_400 = null;
-                                try
-                                {
-                                    if (__effectiveReadResponseAsString)
-                                    {
-                                        __content_400 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_400 = __content_400 is not { Length: > 0 } ? null : global::DeepInfra.DeepError.FromJson(__content_400, JsonSerializerContext);
-                                    }
-                                    else
-                                    {
-                                        __content_400 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-
-                                        __value_400 = __content_400 is not { Length: > 0 } ? null : global::DeepInfra.DeepError.FromJson(__content_400, JsonSerializerContext);
-                                    }
-                                }
-                                catch (global::System.Exception __ex)
-                                {
-                                    __exception_400 = __ex;
-                                }
-
-
-                                throw global::DeepInfra.ApiException<global::DeepInfra.DeepError>.Create(
-                                    statusCode: __response.StatusCode,
-                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
-                                    innerException: __exception_400,
-                                    responseBody: __content_400,
-                                    responseObject: __value_400,
-                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
-                                        __response.Headers,
-                                        h => h.Key,
-                                        h => h.Value));
-                            }
                             // Not Found
                             if ((int)__response.StatusCode == 404)
                             {

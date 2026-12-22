@@ -17,7 +17,7 @@ internal static partial class LogsMetricsDeploymentLogsQueryCommandApiCommand
     private static Option<string?> PodName { get; } = new(
         name: @"--pod-name")
     {
-        Description = @"the pod name to get the logs from",
+        Description = @"the pod name to get the logs from, one of those `/v1/deployment_logs/pods` lists",
     };
 
     private static Option<string?> From { get; } = new(
@@ -76,7 +76,8 @@ internal static partial class LogsMetricsDeploymentLogsQueryCommandApiCommand
     {
         var command = new Command(commandName ?? @"deployment-logs-query", @"Deployment Logs Query
 Query deployment logs.
-* Without timestamps (from/to) returns last `limit` messages (in last month).
+* Reads only the pods `/v1/deployment_logs/pods` lists: those running now, and those that logged in about the last 24 hours. The 24 hours are approximate: a pod that stopped some hours earlier can still be listed. Another `pod_name` is a 404.
+* Without timestamps (from/to) returns last `limit` messages (in the last 7 days).
 * With `from` only, returns first `limit` messages after `from` (inclusive).
 * With `to` only, returns last `limit` messages before `to` (inclusive).
 * With both `from` and `to`, return the first `limit` messages after `from`, but not later than `to`.

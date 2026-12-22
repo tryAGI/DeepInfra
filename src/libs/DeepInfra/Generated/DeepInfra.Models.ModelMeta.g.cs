@@ -48,6 +48,12 @@ namespace DeepInfra
         public string? Contract { get; set; }
 
         /// <summary>
+        /// licence-fee lines: who the fee is paid to, shown like on invoices
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("licensor")]
+        public string? Licensor { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -66,6 +72,9 @@ namespace DeepInfra
         /// <param name="contract">
         /// bare-metal contract description, shown like on invoices
         /// </param>
+        /// <param name="licensor">
+        /// licence-fee lines: who the fee is paid to, shown like on invoices
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -75,7 +84,8 @@ namespace DeepInfra
             string task,
             string? planId,
             bool? @private,
-            string? contract)
+            string? contract,
+            string? licensor)
         {
             this.Provider = provider ?? throw new global::System.ArgumentNullException(nameof(provider));
             this.ModelName = modelName ?? throw new global::System.ArgumentNullException(nameof(modelName));
@@ -83,6 +93,7 @@ namespace DeepInfra
             this.PlanId = planId;
             this.Private = @private;
             this.Contract = contract;
+            this.Licensor = licensor;
         }
 
         /// <summary>

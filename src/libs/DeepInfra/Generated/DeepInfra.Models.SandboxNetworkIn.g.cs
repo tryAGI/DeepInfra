@@ -23,6 +23,12 @@ namespace DeepInfra
         public global::System.Collections.Generic.IList<string>? Allow { get; set; }
 
         /// <summary>
+        /// Ignored. A `network` object read from the API carries it and can be sent back as it is.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("status")]
+        public global::DeepInfra.SandboxNetworkStatus? Status { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -37,15 +43,20 @@ namespace DeepInfra
         /// <param name="allow">
         /// The hosts an `allowlist` rule reaches. For now it must be exactly ["api.deepinfra.com"]; other modes take no list.
         /// </param>
+        /// <param name="status">
+        /// Ignored. A `network` object read from the API carries it and can be sent back as it is.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public SandboxNetworkIn(
             global::DeepInfra.SandboxNetworkMode mode,
-            global::System.Collections.Generic.IList<string>? allow)
+            global::System.Collections.Generic.IList<string>? allow,
+            global::DeepInfra.SandboxNetworkStatus? status)
         {
             this.Mode = mode;
             this.Allow = allow;
+            this.Status = status;
         }
 
         /// <summary>

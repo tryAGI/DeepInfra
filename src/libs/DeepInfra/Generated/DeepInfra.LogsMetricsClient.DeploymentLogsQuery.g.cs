@@ -56,7 +56,8 @@ namespace DeepInfra
         /// <summary>
         /// Deployment Logs Query<br/>
         /// Query deployment logs.<br/>
-        /// * Without timestamps (from/to) returns last `limit` messages (in last month).<br/>
+        /// * Reads only the pods `/v1/deployment_logs/pods` lists: those running now, and those that logged in about the last 24 hours. The 24 hours are approximate: a pod that stopped some hours earlier can still be listed. Another `pod_name` is a 404.<br/>
+        /// * Without timestamps (from/to) returns last `limit` messages (in the last 7 days).<br/>
         /// * With `from` only, returns first `limit` messages after `from` (inclusive).<br/>
         /// * With `to` only, returns last `limit` messages before `to` (inclusive).<br/>
         /// * With both `from` and `to`, return the first `limit` messages after `from`, but not later than `to`.<br/>
@@ -66,7 +67,7 @@ namespace DeepInfra
         /// the deploy id to get the logs from
         /// </param>
         /// <param name="podName">
-        /// the pod name to get the logs from
+        /// the pod name to get the logs from, one of those `/v1/deployment_logs/pods` lists
         /// </param>
         /// <param name="from">
         /// start of period, in fractional seconds since unix epoch (inclusive)
@@ -111,7 +112,8 @@ namespace DeepInfra
         /// <summary>
         /// Deployment Logs Query<br/>
         /// Query deployment logs.<br/>
-        /// * Without timestamps (from/to) returns last `limit` messages (in last month).<br/>
+        /// * Reads only the pods `/v1/deployment_logs/pods` lists: those running now, and those that logged in about the last 24 hours. The 24 hours are approximate: a pod that stopped some hours earlier can still be listed. Another `pod_name` is a 404.<br/>
+        /// * Without timestamps (from/to) returns last `limit` messages (in the last 7 days).<br/>
         /// * With `from` only, returns first `limit` messages after `from` (inclusive).<br/>
         /// * With `to` only, returns last `limit` messages before `to` (inclusive).<br/>
         /// * With both `from` and `to`, return the first `limit` messages after `from`, but not later than `to`.<br/>
@@ -121,7 +123,7 @@ namespace DeepInfra
         /// the deploy id to get the logs from
         /// </param>
         /// <param name="podName">
-        /// the pod name to get the logs from
+        /// the pod name to get the logs from, one of those `/v1/deployment_logs/pods` lists
         /// </param>
         /// <param name="from">
         /// start of period, in fractional seconds since unix epoch (inclusive)

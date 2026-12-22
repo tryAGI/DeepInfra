@@ -33,7 +33,7 @@ namespace DeepInfra
         public string? Image { get; set; }
 
         /// <summary>
-        /// The sandbox's network rule. It holds for the life of the sandbox.
+        /// The sandbox's network rule. `PUT /v1/sandboxes/{sandbox_id}/network` changes it.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("network")]
         public global::DeepInfra.SandboxNetworkIn? Network { get; set; }
@@ -58,7 +58,7 @@ namespace DeepInfra
         /// Public container image to boot from instead of the default one, as [registry/]repository[:tag][@sha256:digest]; registries: docker.io, gcr.io, ghcr.io, mcr.microsoft.com, nvcr.io, public.ecr.aws, quay.io. It is pinned at create to the digest of its linux/amd64 manifest, which must be at most 4 GiB compressed, 20 GB unpacked and 127 layers, and must provide /bin/sh (busybox is enough). Commands run as root; its ENTRYPOINT and CMD are not run.
         /// </param>
         /// <param name="network">
-        /// The sandbox's network rule. It holds for the life of the sandbox.
+        /// The sandbox's network rule. `PUT /v1/sandboxes/{sandbox_id}/network` changes it.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

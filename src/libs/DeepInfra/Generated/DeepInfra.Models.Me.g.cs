@@ -227,6 +227,12 @@ namespace DeepInfra
         public bool? ShowSignupForm { get; set; }
 
         /// <summary>
+        /// Whether the account accepts marketing emails; null until the account makes a choice
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("marketing_emails")]
+        public bool? MarketingEmails { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("checklist")]
@@ -325,6 +331,9 @@ namespace DeepInfra
         /// Frontend should route the user into the post-signup account-details form<br/>
         /// Default Value: false
         /// </param>
+        /// <param name="marketingEmails">
+        /// Whether the account accepts marketing emails; null until the account makes a choice
+        /// </param>
         /// <param name="checklist"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -363,6 +372,7 @@ namespace DeepInfra
             bool? mfaEnabled,
             bool? mfaAvailable,
             bool? showSignupForm,
+            bool? marketingEmails,
             global::DeepInfra.Checklist? checklist)
         {
             this.Uid = uid ?? throw new global::System.ArgumentNullException(nameof(uid));
@@ -398,6 +408,7 @@ namespace DeepInfra
             this.MfaEnabled = mfaEnabled;
             this.MfaAvailable = mfaAvailable;
             this.ShowSignupForm = showSignupForm;
+            this.MarketingEmails = marketingEmails;
             this.Checklist = checklist;
         }
 
