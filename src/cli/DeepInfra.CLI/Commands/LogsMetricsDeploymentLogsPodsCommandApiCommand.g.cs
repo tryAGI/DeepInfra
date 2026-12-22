@@ -14,18 +14,6 @@ internal static partial class LogsMetricsDeploymentLogsPodsCommandApiCommand
         Required = true,
     };
 
-    private static Option<string?> From { get; } = new(
-        name: @"--from")
-    {
-        Description = @"start of period, in fractional seconds since unix epoch (default: the deployment's creation)",
-    };
-
-    private static Option<string?> To { get; } = new(
-        name: @"--to")
-    {
-        Description = @"end of period, in fractional seconds since unix epoch (default: now)",
-    };
-
     private static Option<string?> XiApiKey { get; } = new(
         name: @"--xi-api-key")
     {
@@ -63,12 +51,8 @@ internal static partial class LogsMetricsDeploymentLogsPodsCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"deployment-logs-pods", @"Deployment Logs Pods
-List the pods with log streams for a deployment in the period.
-* `from` defaults to the deployment's creation, `to` to now; a later `to` counts as now.
-* Logs are kept for about 7 days; pods that logged only before that are not listed.");
+List the pods a deployment's logs cover, the only ones `/v1/deployment_logs/query` reads: those running now (`live`), and those that logged in about the last 24 hours. The 24 hours are approximate: a pod that stopped some hours earlier can still be listed.");
                         command.Options.Add(DeployId);
-                        command.Options.Add(From);
-                        command.Options.Add(To);
                         command.Options.Add(XiApiKey);
                         command.Options.Add(XApiKey);
 
@@ -77,8 +61,6 @@ List the pods with log streams for a deployment in the period.
             await CliRuntime.RunAsync(async () =>
             {
                         var deployId = parseResult.GetRequiredValue(DeployId);
-                        var from = parseResult.GetValue(From);
-                        var to = parseResult.GetValue(To);
                         var xiApiKey = parseResult.GetValue(XiApiKey);
                         var xApiKey = parseResult.GetValue(XApiKey);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
@@ -86,27 +68,17 @@ List the pods with log streams for a deployment in the period.
 
                                 var response = await client.LogsMetrics.DeploymentLogsPodsAsync(
                                     deployId: deployId,
-                                    from: from,
-                                    to: to,
                                     xiApiKey: xiApiKey,
                                     xApiKey: xApiKey,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 
-                                if (!await CliRuntime.TryWriteOutputDirectoryAsync(
-                                        parseResult,
-                                        response,
-                                        global::DeepInfra.SourceGenerationContext.Default,
-                                        @"Pods",
-                                        cancellationToken).ConfigureAwait(false))
-                                {
                                 await CliRuntime.WriteResponseAsync(
                                     parseResult,
                                     response,
                                     global::DeepInfra.SourceGenerationContext.Default,
                                     FormatResponse,
                                     cancellationToken).ConfigureAwait(false);
-                                }
             }, cancellationToken).ConfigureAwait(false));
         CustomizeCommand(ref command);
         return command;

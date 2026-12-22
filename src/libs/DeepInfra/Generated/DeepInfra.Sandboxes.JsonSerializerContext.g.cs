@@ -31,6 +31,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxExecIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkMode), TypeInfoPropertyName = "SandboxNetworkMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkStatus), TypeInfoPropertyName = "SandboxNetworkStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxPlanOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::DeepInfra.SandboxOut>))]
@@ -39,6 +40,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkMode?), TypeInfoPropertyName = "NullableSandboxNetworkMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkStatus?), TypeInfoPropertyName = "NullableSandboxNetworkStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.ValidationError>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::DeepInfra.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
@@ -127,7 +129,11 @@ namespace DeepInfra
                 return
                     typeToConvert == typeof(global::DeepInfra.SandboxNetworkMode)
 
-                    || typeToConvert == typeof(global::DeepInfra.SandboxNetworkMode?);
+                    || typeToConvert == typeof(global::DeepInfra.SandboxNetworkMode?)
+
+                    || typeToConvert == typeof(global::DeepInfra.SandboxNetworkStatus)
+
+                    || typeToConvert == typeof(global::DeepInfra.SandboxNetworkStatus?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -142,6 +148,16 @@ namespace DeepInfra
                 if (typeToConvert == typeof(global::DeepInfra.SandboxNetworkMode?))
                 {
                     return new global::DeepInfra.JsonConverters.SandboxNetworkModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SandboxNetworkStatus))
+                {
+                    return new global::DeepInfra.JsonConverters.SandboxNetworkStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::DeepInfra.SandboxNetworkStatus?))
+                {
+                    return new global::DeepInfra.JsonConverters.SandboxNetworkStatusNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

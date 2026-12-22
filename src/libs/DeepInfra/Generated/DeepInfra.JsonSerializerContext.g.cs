@@ -195,6 +195,10 @@ namespace DeepInfra
 
             typeof(global::DeepInfra.JsonConverters.SandboxNetworkModeNullableJsonConverter),
 
+            typeof(global::DeepInfra.JsonConverters.SandboxNetworkStatusJsonConverter),
+
+            typeof(global::DeepInfra.JsonConverters.SandboxNetworkStatusNullableJsonConverter),
+
             typeof(global::DeepInfra.JsonConverters.SchemaVariantKeyJsonConverter),
 
             typeof(global::DeepInfra.JsonConverters.SchemaVariantKeyNullableJsonConverter),
@@ -683,6 +687,7 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxExecIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkMode), TypeInfoPropertyName = "SandboxNetworkMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxNetworkStatus), TypeInfoPropertyName = "SandboxNetworkStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SandboxPlanOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SchemaOut))]

@@ -18,6 +18,7 @@ internal static partial class SandboxesApiGroupCommand
                          command.Subcommands.Add(SandboxesListSandboxPlansCommandApiCommand.Create());
                          command.Subcommands.Add(SandboxesListSandboxesCommandApiCommand.Create());
                          command.Subcommands.Add(SandboxesReadFileCommandApiCommand.Create());
+                         command.Subcommands.Add(SandboxesSetSandboxNetworkRuleCommandApiCommand.Create());
                          command.Subcommands.Add(SandboxesStartSandboxCommandApiCommand.Create());
                          command.Subcommands.Add(SandboxesStopSandboxCommandApiCommand.Create());
                          command.Subcommands.Add(SandboxesWriteFileCommandApiCommand.Create());
