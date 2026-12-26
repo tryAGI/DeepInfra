@@ -144,5 +144,76 @@ namespace DeepInfra
             string? serviceTier = default,
             global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Openai Audio Translations
+        /// </summary>
+        /// <param name="xDeepinfraSource"></param>
+        /// <param name="xiApiKey"></param>
+        /// <param name="xApiKey"></param>
+        /// <param name="file">
+        /// The memory to send as the multipart 'file' file part without copying it into an array. Keep it valid and unmodified until the call completes, including retries; it is resent as-is on each attempt and never retained.
+        /// </param>
+        /// <param name="filename"></param>
+        /// <param name="model"></param>
+        /// <param name="prompt"></param>
+        /// <param name="responseFormat">
+        /// Default Value: json
+        /// </param>
+        /// <param name="temperature">
+        /// Default Value: 0
+        /// </param>
+        /// <param name="serviceTier"></param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::DeepInfra.ApiException"></exception>
+        global::System.Threading.Tasks.Task<string> OpenaiAudioTranslationsAsync(
+            global::System.ReadOnlyMemory<byte> file,
+            string filename,
+            string model,
+            string? xDeepinfraSource = default,
+            string? xiApiKey = default,
+            string? xApiKey = default,
+            string? prompt = default,
+            global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat? responseFormat = default,
+            double? temperature = default,
+            string? serviceTier = default,
+            global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Openai Audio Translations
+        /// </summary>
+        /// <param name="xDeepinfraSource"></param>
+        /// <param name="xiApiKey"></param>
+        /// <param name="xApiKey"></param>
+        /// <param name="file">
+        /// The sequence to send as the multipart 'file' file part without copying it into an array. Keep it valid and unmodified until the call completes, including retries; it is resent as-is on each attempt and never retained.
+        /// </param>
+        /// <param name="filename"></param>
+        /// <param name="model"></param>
+        /// <param name="prompt"></param>
+        /// <param name="responseFormat">
+        /// Default Value: json
+        /// </param>
+        /// <param name="temperature">
+        /// Default Value: 0
+        /// </param>
+        /// <param name="serviceTier"></param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::DeepInfra.ApiException"></exception>
+        global::System.Threading.Tasks.Task<string> OpenaiAudioTranslationsAsync(
+            global::System.Buffers.ReadOnlySequence<byte> file,
+            string filename,
+            string model,
+            string? xDeepinfraSource = default,
+            string? xiApiKey = default,
+            string? xApiKey = default,
+            string? prompt = default,
+            global::DeepInfra.BodyOpenaiAudioTranslationsV1AudioTranslationsPostResponseFormat? responseFormat = default,
+            double? temperature = default,
+            string? serviceTier = default,
+            global::DeepInfra.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
     }
 }
