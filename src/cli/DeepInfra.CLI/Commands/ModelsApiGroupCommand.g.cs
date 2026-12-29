@@ -24,7 +24,6 @@ internal static partial class ModelsApiGroupCommand
                          command.Subcommands.Add(ModelsModelsFeaturedCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsModelsInfoCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsModelsListCommandApiCommand.Create());
-                         command.Subcommands.Add(ModelsModelsLoraListCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsOpenaiModelsCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsOpenrouterModelsCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsPrivateModelsListCommandApiCommand.Create());

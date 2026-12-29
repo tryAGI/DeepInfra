@@ -211,10 +211,6 @@ namespace DeepInfra
 
             typeof(global::DeepInfra.JsonConverters.ServiceTierNullableJsonConverter),
 
-            typeof(global::DeepInfra.JsonConverters.SourceTypeEnumJsonConverter),
-
-            typeof(global::DeepInfra.JsonConverters.SourceTypeEnumNullableJsonConverter),
-
             typeof(global::DeepInfra.JsonConverters.StandardArgsKvCacheDtypeJsonConverter),
 
             typeof(global::DeepInfra.JsonConverters.StandardArgsKvCacheDtypeNullableJsonConverter),
@@ -465,8 +461,6 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ChoiceAnswer))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, double>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.CompletionMultiModalData))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.CreateLoraApiRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SourceModel))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.CreatedApiToken))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.CustomerRateLimitRequestOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.RateLimitRequestState), TypeInfoPropertyName = "RateLimitRequestState2")]
@@ -695,7 +689,6 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ScopedJWTIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ScopedJWTOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.ScoreAnswer))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SourceTypeEnum), TypeInfoPropertyName = "SourceTypeEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SshKeyIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.SshKeyOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.StandardArgsKvCacheDtype), TypeInfoPropertyName = "StandardArgsKvCacheDtype2")]
@@ -705,7 +698,6 @@ namespace DeepInfra
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.Usage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.TokenizeIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.TokenizeOut))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.UpdateLoraApiRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.VideoGenerationIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.VideoGenerationOut))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::DeepInfra.WebLiveMetricsOut))]

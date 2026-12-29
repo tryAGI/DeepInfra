@@ -4,7 +4,7 @@
 namespace DeepInfra
 {
     /// <summary>
-    /// The DeepInfra API provides serverless AI inference, custom model deployments, and GPU rentals.<br/>
+    /// The DeepInfra API provides serverless AI inference and custom model deployments.<br/>
     /// If no httpClient is provided, a new one will be created.<br/>
     /// If no baseUri is provided, the default baseUri from OpenAPI spec will be used.
     /// </summary>
@@ -104,11 +104,6 @@ namespace DeepInfra
         /// Native DeepInfra inference API for models and deployments.
         /// </summary>
         public InferenceClient Inference { get; }
-
-        /// <summary>
-        /// Create, manage, and query LoRA adapter models.
-        /// </summary>
-        public LoRAAdaptersClient LoRAAdapters { get; }
 
         /// <summary>
         /// Query inference logs, deployment logs, and usage metrics.

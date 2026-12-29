@@ -25,7 +25,6 @@ internal static partial class ApiCommand
                          command.Subcommands.Add(ImageGenerationApiGroupCommand.Create());
                          command.Subcommands.Add(InferenceApiGroupCommand.Create());
                          command.Subcommands.Add(LogsMetricsApiGroupCommand.Create());
-                         command.Subcommands.Add(LoRAAdaptersApiGroupCommand.Create());
                          command.Subcommands.Add(ModelsApiGroupCommand.Create());
                          command.Subcommands.Add(ResponsesApiGroupCommand.Create());
                          command.Subcommands.Add(SandboxesApiGroupCommand.Create());
